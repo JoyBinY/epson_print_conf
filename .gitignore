@@ -168,3 +168,52 @@ devices*.xml
 .console_history
 
 lpr_jobs/
+
+# C/C++ build artifacts
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+*.app
+*.d
+*.gch
+*.pch
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+CPackConfig.cmake
+CPackSourceConfig.cmake
+install_manifest.txt
+compile_commands.json
+_deps/
+
+# Build directories
+build/
+cmake-build-*/
+out/
+
+# Qt / moc autogen
+*_autogen/
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+
+# Ninja / Make
+.ninja_deps
+.ninja_log
+*.ninja
+
+# IDE / editor
+.vs/
+.vscode/
+*.user

@@ -1,0 +1,10433 @@
+{
+  "L386": {
+    "read_key": [
+      16,
+      8
+    ],
+    "write_key": "Sinabung",
+    "printer_head_id_h": [
+      122,
+      123,
+      124,
+      125
+    ],
+    "printer_head_id_f": [
+      129
+    ],
+    "main_waste": {
+      "oids": [
+        24,
+        25,
+        30
+      ],
+      "divider": 62.07
+    },
+    "borderless_waste": {
+      "oids": [
+        26,
+        27,
+        34
+      ],
+      "divider": 24.2
+    },
+    "raw_waste_reset": {
+      "24": 0,
+      "25": 0,
+      "30": 0,
+      "28": 0,
+      "29": 0,
+      "46": 94,
+      "26": 0,
+      "27": 0,
+      "34": 0,
+      "47": 94,
+      "49": 0
+    },
+    "stats": {
+      "Manual cleaning counter": [
+        147
+      ],
+      "Timer cleaning counter": [
+        149
+      ],
+      "Power cleaning counter": [
+        148
+      ],
+      "Total print pass counter": [
+        171,
+        170,
+        169,
+        168
+      ],
+      "Total print page counter": [
+        167,
+        166,
+        165,
+        164
+      ],
+      "Total scan counter": [
+        471,
+        470,
+        469,
+        468
+      ],
+      "First TI received time": [
+        173,
+        172
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        46
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        47
+      ],
+      "Power off timer": [
+        359,
+        358
+      ]
+    },
+    "serial_number": [
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201
+    ],
+    "last_printer_fatal_errors": [
+      453,
+      452,
+      455,
+      454,
+      457,
+      456,
+      459,
+      458,
+      461,
+      460,
+      467,
+      499,
+      498,
+      501,
+      500,
+      503,
+      502,
+      505,
+      504,
+      507,
+      506
+    ]
+  },
+  "XP-205": {
+    "read_key": [
+      25,
+      7
+    ],
+    "write_key": "Wakatobi",
+    "printer_head_id_h": [
+      122,
+      123,
+      124,
+      125,
+      126
+    ],
+    "printer_head_id_f": [
+      136,
+      137,
+      138,
+      129
+    ],
+    "main_waste": {
+      "oids": [
+        24,
+        25,
+        30
+      ],
+      "divider": 73.5
+    },
+    "borderless_waste": {
+      "oids": [
+        26,
+        27,
+        34
+      ],
+      "divider": 34.34
+    },
+    "serial_number": [
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201
+    ],
+    "stats": {
+      "Manual cleaning counter": [
+        147
+      ],
+      "Timer cleaning counter": [
+        149
+      ],
+      "Ink replacement cleaning counter": [
+        148
+      ],
+      "Total print pass counter": [
+        171,
+        170,
+        169,
+        168
+      ],
+      "Total print page counter": [
+        167,
+        166,
+        165,
+        164
+      ],
+      "Total scan counter": [
+        471,
+        470,
+        469,
+        468
+      ],
+      "First TI received time": [
+        173,
+        172
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        46
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        47
+      ],
+      "Power off timer": [
+        359,
+        358
+      ]
+    },
+    "raw_waste_reset": {
+      "24": 0,
+      "25": 0,
+      "30": 0,
+      "28": 0,
+      "29": 0,
+      "46": 94,
+      "26": 0,
+      "27": 0,
+      "34": 0,
+      "47": 94,
+      "49": 0
+    },
+    "ink_replacement_counters": {
+      "Black": {
+        "1B": 242,
+        "1S": 208,
+        "1L": 209
+      },
+      "Yellow": {
+        "1B": 248,
+        "1S": 246,
+        "1L": 247
+      },
+      "Magenta": {
+        "1B": 251,
+        "1S": 249,
+        "1L": 250
+      },
+      "Cyan": {
+        "1B": 245,
+        "1S": 243,
+        "1L": 244
+      }
+    },
+    "last_printer_fatal_errors": [
+      60,
+      203,
+      204,
+      205,
+      206,
+      467
+    ],
+    "wifi_mac_address": [
+      130,
+      131,
+      132,
+      133,
+      134,
+      135
+    ],
+    "brand_name": [
+      868,
+      869,
+      870,
+      871,
+      872,
+      873,
+      874,
+      875,
+      876,
+      877,
+      878,
+      879,
+      880,
+      881,
+      882,
+      883,
+      884,
+      885,
+      886,
+      887,
+      888,
+      889,
+      890,
+      891,
+      892,
+      893,
+      894,
+      895,
+      896,
+      897,
+      898,
+      899,
+      900,
+      901,
+      902,
+      903,
+      904,
+      905,
+      906,
+      907,
+      908,
+      909,
+      910,
+      911,
+      912,
+      913,
+      914,
+      915,
+      916,
+      917,
+      918,
+      919,
+      920,
+      921,
+      922,
+      923,
+      924,
+      925,
+      926,
+      927,
+      928,
+      929,
+      930,
+      931
+    ],
+    "model_name": [
+      934,
+      935,
+      936,
+      937,
+      938,
+      939,
+      940,
+      941,
+      942,
+      943,
+      944,
+      945,
+      946,
+      947,
+      948,
+      949,
+      950,
+      951,
+      952,
+      953,
+      954,
+      955,
+      956,
+      957,
+      958,
+      959,
+      960,
+      961,
+      962,
+      963,
+      964,
+      965,
+      966,
+      967,
+      968,
+      969,
+      970,
+      971,
+      972,
+      973,
+      974,
+      975,
+      976,
+      977,
+      978,
+      979,
+      980,
+      981,
+      982,
+      983,
+      984,
+      985,
+      986,
+      987,
+      988,
+      989,
+      990,
+      991,
+      992,
+      993,
+      994,
+      995,
+      996,
+      997
+    ]
+  },
+  "ET-4700": {
+    "read_key": [
+      151,
+      7
+    ],
+    "write_key": "Maribaya",
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 63.46
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 34.16
+    },
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0
+    },
+    "stats": {
+      "First TI received time": [
+        9,
+        8
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter": [
+        776,
+        775,
+        774,
+        773
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ],
+      "Total scan counter % (ADF)": [
+        1855,
+        1854,
+        1853,
+        1852
+      ],
+      "Ink replacement counter - Black": [
+        554
+      ],
+      "Ink replacement counter - Cyan": [
+        555
+      ],
+      "Ink replacement counter - Magenta": [
+        556
+      ],
+      "Ink replacement counter - Yellow": [
+        557
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ]
+    },
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ]
+  },
+  "Stylus Photo PX720WD": {
+    "read_key": [
+      54,
+      6
+    ],
+    "write_key": "IhroroQU",
+    "main_waste": {
+      "divider": 79.23,
+      "oids": [
+        14,
+        15
+      ]
+    },
+    "borderless_waste": {
+      "divider": 122.84,
+      "oids": [
+        16,
+        17
+      ]
+    },
+    "raw_waste_reset": {
+      "8": 0,
+      "9": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "16": 0,
+      "17": 0,
+      "18": 0,
+      "19": 0
+    },
+    "stats": {
+      "Manual cleaning counter": [
+        126
+      ],
+      "Timer cleaning counter": [
+        97
+      ],
+      "Total print pass counter": [
+        47,
+        46,
+        45,
+        44
+      ],
+      "Total print page counter": [
+        159,
+        158
+      ],
+      "Total print page counter - duplex": [
+        161,
+        160
+      ],
+      "Total print CD-R counter": [
+        75,
+        74
+      ],
+      "Total CD-R tray open/close counter": [
+        163,
+        162
+      ],
+      "Total scan counter": [
+        477,
+        476,
+        475,
+        474
+      ]
+    },
+    "ink_replacement_counters": {
+      "Black": {
+        "1S": 102,
+        "2S": 103,
+        "3S": 98
+      },
+      "Yellow": {
+        "1S": 112,
+        "2S": 113,
+        "4S": 171
+      },
+      "Magenta": {
+        "1S": 104,
+        "2S": 105,
+        "4S": 99
+      },
+      "Cyan": {
+        "1S": 108,
+        "2S": 109,
+        "4S": 101
+      },
+      "Light Magenta": {
+        "1S": 106,
+        "2S": 107,
+        "3S": 100
+      },
+      "Light Cyan": {
+        "1S": 110,
+        "2S": 111,
+        "3S": 155
+      }
+    },
+    "serial_number": [
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240
+    ]
+  },
+  "Stylus Photo PX730WD": {
+    "read_key": [
+      119,
+      8
+    ],
+    "write_key": "Cattleya",
+    "main_waste": {
+      "oids": [
+        14,
+        15,
+        60
+      ],
+      "divider": 81.82
+    },
+    "borderless_waste": {
+      "oids": [
+        16,
+        17,
+        60
+      ],
+      "divider": 122.88
+    },
+    "raw_waste_reset": {
+      "8": 0,
+      "9": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "16": 0,
+      "17": 0,
+      "18": 0,
+      "19": 0,
+      "60": 0,
+      "61": 94,
+      "62": 94
+    },
+    "stats": {
+      "Manual cleaning counter": [
+        126
+      ],
+      "Timer cleaning counter": [
+        97
+      ],
+      "Total print pass counter": [
+        44,
+        45,
+        46,
+        47
+      ],
+      "Total print page counter": [
+        158,
+        159
+      ],
+      "Total print page counter (duplex)": [
+        160,
+        161
+      ],
+      "Total print CD-R counter": [
+        74,
+        75
+      ],
+      "Total print CD-R tray open/close counter": [
+        162,
+        163
+      ],
+      "Total scan counter": [
+        474,
+        475,
+        476,
+        477
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        61
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        62
+      ]
+    },
+    "last_printer_fatal_errors": [
+      59,
+      192,
+      193,
+      194,
+      195,
+      92
+    ],
+    "ink_replacement_counters": {
+      "Black": {
+        "1S": 102,
+        "2S": 103,
+        "3S": 98
+      },
+      "Yellow": {
+        "1S": 112,
+        "2S": 113,
+        "4S": 171
+      },
+      "Magenta": {
+        "1S": 104,
+        "2S": 105,
+        "4S": 99
+      },
+      "Cyan": {
+        "1S": 108,
+        "2S": 109,
+        "4S": 101
+      },
+      "Light magenta": {
+        "1S": 106,
+        "2S": 107,
+        "3S": 100
+      },
+      "Light cyan": {
+        "1S": 110,
+        "2S": 111,
+        "3S": 155
+      }
+    },
+    "serial_number": [
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240
+    ]
+  },
+  "WF-7525": {
+    "read_key": [
+      101,
+      0
+    ],
+    "write_key": "Sasanqua",
+    "main_waste": {
+      "oids": [
+        20,
+        21,
+        59
+      ],
+      "divider": 196.5
+    },
+    "borderless_waste": {
+      "oids": [
+        22,
+        23,
+        59
+      ],
+      "divider": 52.05
+    },
+    "serial_number": [
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201
+    ],
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        60
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        61
+      ],
+      "Manual cleaning counter": [
+        131
+      ],
+      "Timer cleaning counter": [
+        134
+      ],
+      "Ink replacement cleaning counter": [
+        133
+      ],
+      "Total print pass counter": [
+        159,
+        158,
+        157,
+        156
+      ],
+      "Total print page counter": [
+        147,
+        146,
+        145,
+        144
+      ],
+      "Total scan counter": [
+        471,
+        470,
+        469,
+        468
+      ],
+      "Total scan counter % (ADF)": [
+        475,
+        474,
+        473,
+        472
+      ]
+    },
+    "ink_replacement_counters": {
+      "Black": {
+        "1L": 242,
+        "1S": 243,
+        "2S": 244
+      },
+      "Yellow": {
+        "1S": 248,
+        "2S": 249,
+        "3S": 250
+      },
+      "Magenta": {
+        "1S": 251,
+        "2S": 252,
+        "3S": 253
+      },
+      "Cyan": {
+        "1S": 245,
+        "2S": 246,
+        "3S": 247
+      }
+    },
+    "raw_waste_reset": {
+      "20": 0,
+      "21": 0,
+      "22": 0,
+      "23": 0,
+      "24": 0,
+      "25": 0,
+      "59": 0,
+      "60": 94,
+      "61": 94
+    }
+  },
+  "L355": {
+    "read_key": [
+      65,
+      9
+    ],
+    "write_key": "Wakatobi",
+    "main_waste": {
+      "oids": [
+        24,
+        25,
+        30
+      ],
+      "divider": 65.0
+    },
+    "raw_waste_reset": {
+      "24": 0,
+      "25": 0,
+      "30": 0,
+      "28": 0,
+      "29": 0,
+      "46": 94
+    },
+    "stats": {
+      "Manual cleaning counter": [
+        147
+      ],
+      "Timer cleaning counter": [
+        149
+      ],
+      "Total print pass counter": [
+        171,
+        170,
+        169,
+        168
+      ],
+      "Total print page counter - Color": [
+        439,
+        438,
+        437,
+        436
+      ],
+      "Total print page counter - Black": [
+        435,
+        434,
+        433,
+        432
+      ],
+      "Total print page counter - Blank": [
+        443,
+        442,
+        441,
+        440
+      ],
+      "Total print page counter": [
+        167,
+        166,
+        165,
+        164
+      ],
+      "Total scan counter": [
+        471,
+        470,
+        469,
+        468
+      ],
+      "First TI received time": [
+        173,
+        172
+      ],
+      "Ink replacement counter - Black": [
+        242
+      ],
+      "Ink replacement counter - Yellow": [
+        244
+      ],
+      "Ink replacement counter - Magenta": [
+        245
+      ],
+      "Ink replacement counter - Cyan": [
+        243
+      ]
+    },
+    "serial_number": [
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201
+    ]
+  },
+  "L366": {
+    "read_key": [
+      130,
+      2
+    ],
+    "write_key": "Gerbera*",
+    "main_waste": {
+      "oids": [
+        24,
+        25,
+        30
+      ],
+      "divider": 62.0625
+    },
+    "borderless_waste": {
+      "oids": [
+        26,
+        27,
+        34
+      ],
+      "divider": 24.2
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        46
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        47
+      ],
+      "Ink replacement counter - Black": [
+        242
+      ],
+      "Ink replacement counter - Yellow": [
+        243
+      ],
+      "Ink replacement counter - Cyan": [
+        244
+      ],
+      "Ink replacement counter - Magenta": [
+        245
+      ]
+    },
+    "raw_waste_reset": {
+      "24": 0,
+      "25": 0,
+      "30": 0,
+      "26": 0,
+      "27": 0,
+      "34": 0,
+      "28": 0,
+      "29": 0,
+      "49": 0,
+      "46": 94,
+      "47": 94
+    },
+    "serial_number": [
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201
+    ]
+  },
+  "L3060": {
+    "read_key": [
+      149,
+      3
+    ],
+    "write_key": "Maninjau",
+    "main_waste": {
+      "oids": [
+        24,
+        25,
+        30
+      ],
+      "divider": 62.07
+    },
+    "borderless_waste": {
+      "oids": [
+        26,
+        27,
+        34
+      ],
+      "divider": 24.2
+    },
+    "raw_waste_reset": {
+      "24": 0,
+      "25": 0,
+      "30": 0,
+      "28": 0,
+      "29": 0,
+      "46": 94,
+      "26": 0,
+      "27": 0,
+      "34": 0,
+      "47": 94
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        46
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        47
+      ],
+      "Manual cleaning counter": [
+        147
+      ],
+      "Timer cleaning counter": [
+        149
+      ],
+      "Power cleaning counter": [
+        148
+      ],
+      "Total print pass counter": [
+        171,
+        170,
+        169,
+        168
+      ],
+      "Total print page counter - rear feed": [
+        167,
+        166,
+        165,
+        164
+      ],
+      "Total scan counter": [
+        471,
+        470,
+        469,
+        468
+      ],
+      "First TI received time": [
+        173,
+        172
+      ],
+      "Ink replacement counter - Black": [
+        242
+      ],
+      "Ink replacement counter - Yellow": [
+        244
+      ],
+      "Ink replacement counter - Magenta": [
+        245
+      ],
+      "Ink replacement counter - Cyan": [
+        243
+      ]
+    },
+    "serial_number": [
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201
+    ]
+  },
+  "ET-2400": {
+    "read_key": [
+      74,
+      54
+    ],
+    "write_key": "Maribaya",
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 63.46
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 34.16
+    },
+    "third_waste": {
+      "oids": [
+        252,
+        253,
+        254
+      ],
+      "divider": 13.0
+    },
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0,
+      "252": 0,
+      "253": 0,
+      "254": 0,
+      "255": 94
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ],
+      "Maintenance required level of 3rd waste ink counter": [
+        255
+      ],
+      "Manual cleaning counter": [
+        90
+      ],
+      "Timer cleaning counter": [
+        89
+      ],
+      "Power cleaning counter": [
+        91
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter": [
+        776,
+        775,
+        774,
+        773
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ]
+    },
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ]
+  },
+  "ET-2600": {
+    "read_key": [
+      16,
+      8
+    ],
+    "write_key": "Sinabung",
+    "main_waste": {
+      "oids": [
+        24,
+        25,
+        30
+      ],
+      "divider": 62.06
+    },
+    "raw_waste_reset": {
+      "24": 0,
+      "25": 0,
+      "30": 0,
+      "28": 0,
+      "29": 0,
+      "46": 94
+    },
+    "stats": {
+      "Manual cleaning counter": [
+        147
+      ],
+      "Timer cleaning counter": [
+        149
+      ],
+      "Power cleaning counter": [
+        148
+      ],
+      "Total print pass counter": [
+        171,
+        170,
+        169,
+        168
+      ],
+      "Total print page counter": [
+        167,
+        166,
+        165,
+        164
+      ],
+      "Total scan counter": [
+        471,
+        470,
+        469,
+        468
+      ],
+      "First TI received time": [
+        173,
+        172
+      ]
+    },
+    "serial_number": [
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201
+    ]
+  },
+  "ET-2720": {
+    "read_key": [
+      151,
+      7
+    ],
+    "write_key": "Maribaya",
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ],
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 63.45
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 34.15
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ],
+      "First TI received time": [
+        9,
+        8
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter - rear feed": [
+        755,
+        754,
+        753,
+        752
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ],
+      "Ink replacement counter - Black": [
+        554
+      ],
+      "Ink replacement counter - Cyan": [
+        555
+      ],
+      "Ink replacement counter - Magenta": [
+        556
+      ],
+      "Ink replacement counter - Yellow": [
+        557
+      ]
+    },
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0
+    }
+  },
+  "ET-2750": {
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ],
+    "read_key": [
+      73,
+      8
+    ],
+    "write_key": "Arantifo",
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 109.13
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 16.31
+    },
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0
+    },
+    "stats": {
+      "First TI received time": [
+        9,
+        8
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter - rear feed": [
+        755,
+        754,
+        753,
+        752
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ],
+      "Ink replacement counter - Black": [
+        554
+      ],
+      "Ink replacement counter - Cyan": [
+        555
+      ],
+      "Ink replacement counter - Magenta": [
+        556
+      ],
+      "Ink replacement counter - Yellow": [
+        557
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ]
+    }
+  },
+  "ET-2800": {
+    "read_key": [
+      74,
+      54
+    ],
+    "write_key": "Maribaya",
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 63.46
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 34.16
+    },
+    "third_waste": {
+      "oids": [
+        252,
+        253,
+        254
+      ],
+      "divider": 13.0
+    },
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0,
+      "252": 0,
+      "253": 0,
+      "254": 0,
+      "255": 94
+    },
+    "stats": {
+      "Manual cleaning counter": [
+        90
+      ],
+      "Timer cleaning counter": [
+        89
+      ],
+      "Power cleaning counter": [
+        91
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter": [
+        776,
+        775,
+        774,
+        773
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ],
+      "Maintenance required level of 3rd waste ink counter": [
+        255
+      ]
+    },
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ]
+  },
+  "ET-2812": {
+    "read_key": [
+      74,
+      54
+    ],
+    "write_key": "Maribaya",
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 63.46
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 34.16
+    },
+    "third_waste": {
+      "oids": [
+        252,
+        253,
+        254
+      ],
+      "divider": 13.0
+    },
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0,
+      "252": 0,
+      "253": 0,
+      "254": 0,
+      "255": 94
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ],
+      "Maintenance required level of 3rd waste ink counter": [
+        255
+      ],
+      "Manual cleaning counter": [
+        90
+      ],
+      "Timer cleaning counter": [
+        89
+      ],
+      "Power cleaning counter": [
+        91
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter": [
+        776,
+        775,
+        774,
+        773
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ]
+    },
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ]
+  },
+  "ET-4800": {
+    "read_key": [
+      74,
+      54
+    ],
+    "write_key": "Maribaya",
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 63.46
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 34.16
+    },
+    "third_waste": {
+      "oids": [
+        252,
+        253,
+        254
+      ],
+      "divider": 13.0
+    },
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0,
+      "252": 0,
+      "253": 0,
+      "254": 0,
+      "255": 94
+    },
+    "stats": {
+      "Manual cleaning counter": [
+        90
+      ],
+      "Timer cleaning counter": [
+        89
+      ],
+      "Power cleaning counter": [
+        91
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter": [
+        776,
+        775,
+        774,
+        773
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ],
+      "Total scan counter % (ADF)": [
+        1855,
+        1854,
+        1853,
+        1852
+      ],
+      "Ink replacement counter %-- Black": [
+        554
+      ],
+      "Ink replacement counter %-- Cyan": [
+        555
+      ],
+      "Ink replacement counter %-- Magenta": [
+        556
+      ],
+      "Ink replacement counter %-- Yellow": [
+        557
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ],
+      "Maintenance required level of 3rd waste ink counter": [
+        255
+      ]
+    },
+    "serial_number": [
+      [
+        793,
+        794,
+        795,
+        796,
+        797,
+        798,
+        799,
+        800,
+        801,
+        802
+      ],
+      [
+        1604,
+        1605,
+        1606,
+        1607,
+        1608,
+        1609,
+        1610,
+        1611,
+        1612,
+        1613
+      ]
+    ],
+    "wifi_mac_address": [
+      1920,
+      1921,
+      1922,
+      1923,
+      1924,
+      1925
+    ]
+  },
+  "L3150": {
+    "read_key": [
+      151,
+      7
+    ],
+    "write_key": "Maribaya",
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 63.46
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 34.16
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ],
+      "First TI received time": [
+        9,
+        8
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter": [
+        776,
+        775,
+        774,
+        773
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ],
+      "Ink replacement counter - Black": [
+        554
+      ],
+      "Ink replacement counter - Cyan": [
+        555
+      ],
+      "Ink replacement counter - Magenta": [
+        556
+      ],
+      "Ink replacement counter - Yellow": [
+        557
+      ]
+    },
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ],
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0
+    }
+  },
+  "L405": {
+    "read_key": [
+      149,
+      3
+    ],
+    "write_key": "Maninjau",
+    "main_waste": {
+      "oids": [
+        24,
+        25,
+        30
+      ],
+      "divider": 62.07
+    },
+    "raw_waste_reset": {
+      "24": 0,
+      "25": 0,
+      "30": 0,
+      "28": 0,
+      "29": 0,
+      "46": 94
+    },
+    "stats": {
+      "Maintenance required level of waste ink counter": [
+        46
+      ],
+      "Manual cleaning counter": [
+        147
+      ],
+      "Timer cleaning counter": [
+        149
+      ],
+      "Power cleaning counter": [
+        148
+      ],
+      "Total print pass counter": [
+        171,
+        170,
+        169,
+        168
+      ],
+      "Total print page counter": [
+        167,
+        166,
+        165,
+        164
+      ],
+      "Total scan counter": [
+        471,
+        470,
+        469,
+        468
+      ],
+      "First TI received time": [
+        173,
+        172
+      ],
+      "Ink replacement counter - Black": [
+        242
+      ],
+      "Ink replacement counter - Yellow": [
+        244
+      ],
+      "Ink replacement counter - Magenta": [
+        245
+      ],
+      "Ink replacement counter - Cyan": [
+        243
+      ]
+    },
+    "serial_number": [
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201
+    ]
+  },
+  "R2000": {
+    "read_key": [
+      1,
+      0
+    ],
+    "write_key": "Yutamori",
+    "main_waste": {
+      "divider": 215.0,
+      "oids": [
+        87,
+        88
+      ]
+    },
+    "borderless_waste": {
+      "divider": 70.3,
+      "oids": [
+        89,
+        90
+      ]
+    },
+    "raw_waste_reset": {
+      "83": 0,
+      "84": 0,
+      "85": 0,
+      "86": 0,
+      "87": 0,
+      "88": 0,
+      "89": 0,
+      "90": 0,
+      "58": 0,
+      "59": 0
+    },
+    "stats": {
+      "Manual cleaning counter": [
+        362
+      ],
+      "Timer cleaning counter": [
+        364
+      ],
+      "Ink replacement cleaning counter": [
+        363
+      ],
+      "Total print pass counter": [
+        183,
+        182,
+        181,
+        180
+      ],
+      "Total print page counter": [
+        179,
+        178,
+        177,
+        176
+      ],
+      "Total print CD-R counter": [
+        185,
+        184
+      ],
+      "Total print page counter - fine paper": [
+        211,
+        210,
+        209,
+        208
+      ],
+      "Total print page counter - board paper": [
+        193,
+        192
+      ],
+      "Total print page counter - roll paper": [
+        397,
+        396,
+        395,
+        394
+      ],
+      "Ink replacement counter - Yellow": [
+        400
+      ],
+      "Ink replacement counter - Magenta": [
+        401
+      ],
+      "Ink replacement counter - Matte Black": [
+        402
+      ],
+      "Ink replacement counter - Red": [
+        403
+      ],
+      "Ink replacement counter - Orange": [
+        404
+      ],
+      "Ink replacement counter - Photo Black": [
+        405
+      ],
+      "Ink replacement counter - Gloss Optimizer": [
+        406
+      ],
+      "Ink replacement counter - Cyan": [
+        407
+      ]
+    },
+    "serial_number": [
+      466,
+      467,
+      468,
+      469,
+      470,
+      471,
+      472,
+      473,
+      474,
+      475
+    ]
+  },
+  "L4160": {
+    "read_key": [
+      73,
+      8
+    ],
+    "write_key": "Arantifo",
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 109.13
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 16.31
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ],
+      "First TI received time": [
+        9,
+        8
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter": [
+        776,
+        775,
+        774,
+        773
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ],
+      "Ink replacement counter - Black": [
+        554
+      ],
+      "Ink replacement counter - Cyan": [
+        555
+      ],
+      "Ink replacement counter - Magenta": [
+        556
+      ],
+      "Ink replacement counter - Yellow": [
+        557
+      ]
+    },
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ],
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0
+    }
+  },
+  "XP-315": {
+    "read_key": [
+      129,
+      8
+    ],
+    "write_key": "Wakatobi",
+    "printer_head_id_h": [
+      122,
+      123,
+      124,
+      125
+    ],
+    "printer_head_id_f": [
+      129
+    ],
+    "main_waste": {
+      "oids": [
+        24,
+        25
+      ],
+      "divider": 69
+    },
+    "borderless_waste": {
+      "oids": [
+        26,
+        27
+      ],
+      "divider": 32.53
+    },
+    "serial_number": [
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201
+    ],
+    "stats": {
+      "Manual cleaning counter": [
+        147
+      ],
+      "Timer cleaning counter": [
+        149
+      ],
+      "Ink replacement cleaning counter": [
+        148
+      ],
+      "Total print pass counter": [
+        171,
+        170,
+        169,
+        168
+      ],
+      "Total print page counter": [
+        167,
+        166,
+        165,
+        164
+      ],
+      "Total scan counter": [
+        471,
+        470,
+        469,
+        468
+      ],
+      "First TI received time": [
+        173,
+        172
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        46
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        47
+      ],
+      "Power off timer": [
+        359,
+        358
+      ]
+    },
+    "raw_waste_reset": {
+      "24": 0,
+      "25": 0,
+      "30": 0,
+      "28": 0,
+      "29": 0,
+      "46": 94,
+      "26": 0,
+      "27": 0,
+      "34": 0,
+      "47": 94,
+      "49": 0
+    },
+    "ink_replacement_counters": {
+      "Black": {
+        "1B": 242,
+        "1S": 208,
+        "1L": 209
+      },
+      "Yellow": {
+        "1B": 248,
+        "1S": 246,
+        "1L": 247
+      },
+      "Magenta": {
+        "1B": 251,
+        "1S": 249,
+        "1L": 250
+      },
+      "Cyan": {
+        "1B": 245,
+        "1S": 243,
+        "1L": 244
+      }
+    },
+    "last_printer_fatal_errors": [
+      60,
+      203,
+      204,
+      205,
+      206,
+      467
+    ]
+  },
+  "XP-342": {
+    "read_key": [
+      1,
+      5
+    ],
+    "write_key": "Suramadu",
+    "main_waste": {
+      "oids": [
+        24,
+        25,
+        30
+      ],
+      "divider": 39.9
+    },
+    "borderless_waste": {
+      "oids": [
+        26,
+        27,
+        34
+      ],
+      "divider": 32.55
+    },
+    "raw_waste_reset": {
+      "24": 0,
+      "25": 0,
+      "30": 0,
+      "28": 0,
+      "29": 0,
+      "46": 94,
+      "26": 0,
+      "27": 0,
+      "34": 0,
+      "47": 94,
+      "49": 0
+    },
+    "stats": {
+      "Manual cleaning counter": [
+        147
+      ],
+      "Timer cleaning counter": [
+        149
+      ],
+      "Power cleaning counter": [
+        148
+      ],
+      "Total print pass counter": [
+        171,
+        170,
+        169,
+        168
+      ],
+      "Total print page counter": [
+        167,
+        166,
+        165,
+        164
+      ],
+      "Total scan counter": [
+        471,
+        470,
+        469,
+        468
+      ],
+      "First TI received time": [
+        173,
+        172
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        46
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        47
+      ]
+    },
+    "serial_number": [
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201
+    ]
+  },
+  "XP-422": {
+    "read_key": [
+      85,
+      5
+    ],
+    "write_key": "Muscari.",
+    "main_waste": {
+      "oids": [
+        24,
+        25,
+        30
+      ],
+      "divider": 196.5
+    },
+    "borderless_waste": {
+      "oids": [
+        26,
+        27,
+        34
+      ],
+      "divider": 52.05
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        46
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        47
+      ]
+    },
+    "raw_waste_reset": {
+      "24": 0,
+      "25": 0,
+      "26": 0,
+      "27": 0,
+      "28": 0,
+      "29": 0,
+      "30": 0,
+      "34": 0,
+      "46": 94,
+      "47": 94,
+      "49": 0
+    },
+    "serial_number": [
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201
+    ]
+  },
+  "XP-432": {
+    "read_key": [
+      133,
+      5
+    ],
+    "write_key": "Polyxena",
+    "main_waste": {
+      "oids": [
+        24,
+        25,
+        30
+      ],
+      "divider": 39.9
+    },
+    "borderless_waste": {
+      "oids": [
+        26,
+        27,
+        34
+      ],
+      "divider": 32.55
+    },
+    "raw_waste_reset": {
+      "24": 0,
+      "25": 0,
+      "30": 0,
+      "28": 0,
+      "29": 0,
+      "46": 94,
+      "26": 0,
+      "27": 0,
+      "34": 0,
+      "47": 94,
+      "49": 0
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        46
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        47
+      ]
+    }
+  },
+  "XP-540": {
+    "read_key": [
+      20,
+      4
+    ],
+    "write_key": "Firmiana",
+    "main_waste": {
+      "oids": [
+        16,
+        17,
+        6
+      ],
+      "divider": 48.06
+    },
+    "borderless_waste": {
+      "oids": [
+        18,
+        19,
+        6
+      ],
+      "divider": 20.82
+    },
+    "raw_waste_reset": {
+      "16": 0,
+      "17": 0,
+      "6": 0,
+      "52": 94,
+      "20": 0,
+      "21": 0,
+      "18": 0,
+      "19": 0,
+      "53": 94,
+      "493": 0
+    },
+    "stats": {
+      "Timer cleaning counter": [
+        245
+      ],
+      "Total print pass counter": [
+        99,
+        98,
+        97,
+        96
+      ],
+      "Total scan counter": [
+        453,
+        452,
+        451,
+        450
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        52
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        53
+      ]
+    },
+    "serial_number": [
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225
+    ]
+  },
+  "XP-610": {
+    "read_key": [
+      121,
+      4
+    ],
+    "write_key": "Gossypiu",
+    "main_waste": {
+      "oids": [
+        16,
+        17,
+        6
+      ],
+      "divider": 84.5
+    },
+    "borderless_waste": {
+      "oids": [
+        18,
+        19,
+        6
+      ],
+      "divider": 29.03
+    },
+    "raw_waste_reset": {
+      "16": 0,
+      "17": 0,
+      "6": 0,
+      "52": 94,
+      "20": 0,
+      "21": 0,
+      "18": 0,
+      "19": 0,
+      "53": 94,
+      "493": 0
+    },
+    "stats": {
+      "Timer cleaning counter": [
+        245
+      ],
+      "Total print pass counter": [
+        99,
+        98,
+        97,
+        96
+      ],
+      "Total print CD-R counter": [
+        255,
+        254
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        52
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        53
+      ]
+    },
+    "serial_number": [
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225
+    ]
+  },
+  "XP-620": {
+    "read_key": [
+      87,
+      5
+    ],
+    "write_key": "Althaea.",
+    "main_waste": {
+      "oids": [
+        16,
+        17,
+        6
+      ],
+      "divider": 84.5
+    },
+    "borderless_waste": {
+      "oids": [
+        18,
+        19,
+        6
+      ],
+      "divider": 33.7
+    },
+    "raw_waste_reset": {
+      "16": 0,
+      "17": 0,
+      "6": 0,
+      "52": 94,
+      "20": 0,
+      "21": 0,
+      "18": 0,
+      "19": 0,
+      "53": 94,
+      "493": 0
+    },
+    "stats": {
+      "Timer cleaning counter": [
+        245
+      ],
+      "Total print pass counter": [
+        99,
+        98,
+        97,
+        96
+      ],
+      "Total print CD-R counter": [
+        255,
+        254
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        52
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        53
+      ]
+    },
+    "serial_number": [
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225
+    ]
+  },
+  "XP-700": {
+    "read_key": [
+      40,
+      0
+    ],
+    "write_key": "Hibiscus",
+    "main_waste": {
+      "oids": [
+        16,
+        17,
+        6
+      ],
+      "divider": 84.5
+    },
+    "borderless_waste": {
+      "oids": [
+        18,
+        19,
+        6
+      ],
+      "divider": 29.03
+    },
+    "raw_waste_reset": {
+      "16": 0,
+      "17": 0,
+      "6": 0,
+      "52": 94,
+      "20": 0,
+      "21": 0,
+      "18": 0,
+      "19": 0,
+      "53": 94,
+      "493": 0
+    },
+    "stats": {
+      "Timer cleaning counter": [
+        245
+      ],
+      "Total print pass counter": [
+        99,
+        98,
+        97,
+        96
+      ],
+      "Total print CD-R counter": [
+        255,
+        254
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        52
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        53
+      ]
+    },
+    "serial_number": [
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225
+    ]
+  },
+  "XP-760": {
+    "read_key": [
+      87,
+      5
+    ],
+    "write_key": "Althaea.",
+    "main_waste": {
+      "oids": [
+        16,
+        17,
+        6
+      ],
+      "divider": 84.5
+    },
+    "borderless_waste": {
+      "oids": [
+        18,
+        19,
+        6
+      ],
+      "divider": 33.7
+    },
+    "raw_waste_reset": {
+      "16": 0,
+      "17": 0,
+      "6": 0,
+      "52": 94,
+      "20": 0,
+      "21": 0,
+      "18": 0,
+      "19": 0,
+      "53": 94,
+      "493": 0
+    },
+    "stats": {
+      "Timer cleaning counter": [
+        245
+      ],
+      "Total print pass counter": [
+        99,
+        98,
+        97,
+        96
+      ],
+      "Total print CD-R counter": [
+        255,
+        254
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        52
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        53
+      ]
+    },
+    "serial_number": [
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225
+    ]
+  },
+  "XP-830": {
+    "read_key": [
+      40,
+      9
+    ],
+    "write_key": "Irisgarm",
+    "main_waste": {
+      "oids": [
+        16,
+        17,
+        6
+      ],
+      "divider": 84.5
+    },
+    "borderless_waste": {
+      "oids": [
+        18,
+        19,
+        6
+      ],
+      "divider": 33.7
+    },
+    "raw_waste_reset": {
+      "16": 0,
+      "17": 0,
+      "6": 0,
+      "52": 94,
+      "20": 0,
+      "21": 0,
+      "18": 0,
+      "19": 0,
+      "53": 94,
+      "493": 0
+    },
+    "stats": {
+      "Timer cleaning counter": [
+        245
+      ],
+      "Total print pass counter": [
+        99,
+        98,
+        97,
+        96
+      ],
+      "Total print CD-R counter": [
+        255,
+        254
+      ],
+      "Total scan counter": [
+        453,
+        452,
+        451,
+        450
+      ],
+      "Total scan counter % (ADF)": [
+        457,
+        456,
+        455,
+        454
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        52
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        53
+      ]
+    },
+    "serial_number": [
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225
+    ],
+    "idProduct": 4363
+  },
+  "XP-960": {
+    "read_key": [
+      40,
+      9
+    ],
+    "write_key": "Irisgarm",
+    "main_waste": {
+      "oids": [
+        16,
+        17,
+        6
+      ],
+      "divider": 93.85
+    },
+    "borderless_waste": {
+      "oids": [
+        18,
+        19,
+        6
+      ],
+      "divider": 29.77
+    },
+    "raw_waste_reset": {
+      "16": 0,
+      "17": 0,
+      "6": 0,
+      "52": 94,
+      "18": 0,
+      "19": 0,
+      "20": 0,
+      "21": 0,
+      "53": 94,
+      "493": 0
+    },
+    "stats": {
+      "Timer cleaning counter": [
+        245
+      ],
+      "Total print pass counter": [
+        99,
+        98,
+        97,
+        96
+      ],
+      "Total print CD-R counter": [
+        255,
+        254
+      ],
+      "Total scan counter": [
+        453,
+        452,
+        451,
+        450
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        52
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        53
+      ]
+    },
+    "serial_number": [
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225
+    ]
+  },
+  "XP-820": {
+    "read_key": [
+      87,
+      5
+    ],
+    "write_key": "Althaea.",
+    "main_waste": {
+      "oids": [
+        16,
+        17,
+        6
+      ],
+      "divider": 84.5
+    },
+    "borderless_waste": {
+      "oids": [
+        18,
+        19,
+        6
+      ],
+      "divider": 33.7
+    },
+    "raw_waste_reset": {
+      "16": 0,
+      "17": 0,
+      "6": 0,
+      "52": 94,
+      "20": 0,
+      "21": 0,
+      "18": 0,
+      "19": 0,
+      "53": 94,
+      "493": 0
+    },
+    "stats": {
+      "Timer cleaning counter": [
+        245
+      ],
+      "Total print pass counter": [
+        99,
+        98,
+        97,
+        96
+      ],
+      "Total print CD-R counter": [
+        255,
+        254
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        52
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        53
+      ]
+    },
+    "serial_number": [
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225
+    ]
+  },
+  "XP-850": {
+    "read_key": [
+      40,
+      0
+    ],
+    "write_key": "Hibiscus",
+    "main_waste": {
+      "oids": [
+        16,
+        17,
+        6
+      ],
+      "divider": 84.5
+    },
+    "borderless_waste": {
+      "oids": [
+        18,
+        19,
+        6
+      ],
+      "divider": 29.03
+    },
+    "raw_waste_reset": {
+      "16": 0,
+      "17": 0,
+      "6": 0,
+      "52": 94,
+      "20": 0,
+      "21": 0,
+      "18": 0,
+      "19": 0,
+      "53": 94,
+      "493": 0
+    },
+    "stats": {
+      "Timer cleaning counter": [
+        245
+      ],
+      "Total print pass counter": [
+        99,
+        98,
+        97,
+        96
+      ],
+      "Total print CD-R counter": [
+        255,
+        254
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        52
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        53
+      ]
+    },
+    "serial_number": [
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225
+    ]
+  },
+  "XP-7100": {
+    "read_key": [
+      40,
+      5
+    ],
+    "write_key": "Leucojum",
+    "main_waste": {
+      "oids": [
+        16,
+        17,
+        6
+      ],
+      "divider": 84.5
+    },
+    "borderless_waste": {
+      "oids": [
+        18,
+        19,
+        6
+      ],
+      "divider": 33.7
+    },
+    "raw_waste_reset": {
+      "16": 0,
+      "17": 0,
+      "6": 0,
+      "52": 94,
+      "20": 0,
+      "21": 0,
+      "18": 0,
+      "19": 0,
+      "53": 94,
+      "493": 0
+    },
+    "stats": {
+      "First TI received time": [
+        9,
+        8
+      ],
+      "Total print pass counter": [
+        99,
+        98,
+        97,
+        96
+      ],
+      "Total print page counter - front feed lower": [
+        696,
+        695,
+        694,
+        693
+      ],
+      "Total print page counter - front feed upper": [
+        744,
+        743,
+        742,
+        741
+      ],
+      "Total print page counter - rear": [
+        748,
+        747,
+        746,
+        745
+      ],
+      "Total print page counter - duplex": [
+        752,
+        751,
+        750,
+        749
+      ],
+      "Total print CD-R counter": [
+        255,
+        254
+      ],
+      "Total scan counter": [
+        453,
+        452,
+        451,
+        450
+      ],
+      "Total scan counter (ADF)": [
+        457,
+        456,
+        455,
+        454
+      ],
+      "Ink replacement counter - Black": [
+        701
+      ],
+      "Ink replacement counter % PB": [
+        705
+      ],
+      "Ink replacement counter - Cyan": [
+        702
+      ],
+      "Ink replacement counter - Magenta": [
+        703
+      ],
+      "Ink replacement counter - Yellow": [
+        704
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        52
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        53
+      ]
+    },
+    "serial_number": [
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225
+    ]
+  },
+  "XP-2150": {
+    "read_key": [
+      80,
+      9
+    ],
+    "write_key": "Bidadari",
+    "main_waste": {
+      "oids": [
+        337,
+        338,
+        336
+      ],
+      "divider": 69.0
+    },
+    "borderless_waste": {
+      "oids": [
+        339,
+        340,
+        336
+      ],
+      "divider": 30.49
+    },
+    "raw_waste_reset": {
+      "336": 0,
+      "337": 0,
+      "338": 0,
+      "339": 0,
+      "340": 0,
+      "341": 0,
+      "343": 94,
+      "342": 0,
+      "344": 94,
+      "28": 0
+    },
+    "stats": {
+      "First TI received time": [
+        9,
+        8
+      ],
+      "Manual cleaning counter": [
+        203
+      ],
+      "Timer cleaning counter": [
+        205
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ],
+      "Total print page counter": [
+        792,
+        791,
+        790,
+        789
+      ],
+      "Ink replacement counter - Black": [
+        554
+      ],
+      "Ink replacement counter - Cyan": [
+        555
+      ],
+      "Ink replacement counter - Magenta": [
+        556
+      ],
+      "Ink replacement counter - Yellow": [
+        557
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        343
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        344
+      ]
+    },
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ]
+  },
+  "XP-2200": {
+    "read_key": [
+      75,
+      54
+    ],
+    "write_key": "Kenjeran",
+    "main_waste": {
+      "oids": [
+        337,
+        338,
+        336
+      ],
+      "divider": 69.0
+    },
+    "borderless_waste": {
+      "oids": [
+        339,
+        340,
+        336
+      ],
+      "divider": 30.49
+    },
+    "raw_waste_reset": {
+      "336": 0,
+      "337": 0,
+      "338": 0,
+      "339": 0,
+      "340": 0,
+      "341": 0,
+      "343": 94,
+      "342": 0,
+      "344": 94,
+      "28": 0
+    },
+    "stats": {
+      "First TI received time": [
+        9,
+        8
+      ],
+      "Manual cleaning counter": [
+        203
+      ],
+      "Timer cleaning counter": [
+        205
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ],
+      "Total print page counter": [
+        792,
+        791,
+        790,
+        789
+      ],
+      "Ink replacement counter - Black": [
+        554
+      ],
+      "Ink replacement counter - Cyan": [
+        555
+      ],
+      "Ink replacement counter - Magenta": [
+        556
+      ],
+      "Ink replacement counter - Yellow": [
+        557
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        343
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        344
+      ],
+      "Power off timer 1": [
+        230,
+        229
+      ],
+      "Power off timer 2": [
+        231,
+        230
+      ],
+      "Power off timer 3": [
+        262,
+        261
+      ]
+    },
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ],
+    "wifi_mac_address": [
+      1920,
+      1921,
+      1922,
+      1923,
+      1924,
+      1925
+    ]
+  },
+  "ET-2500": {
+    "read_key": [
+      68,
+      1
+    ],
+    "write_key": "Gerbera*",
+    "main_waste": {
+      "oids": [
+        24,
+        25,
+        30
+      ],
+      "divider": 62.07
+    },
+    "raw_waste_reset": {
+      "24": 0,
+      "25": 0,
+      "30": 0,
+      "28": 0,
+      "29": 0,
+      "46": 94
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        46
+      ]
+    },
+    "serial_number": [
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201
+    ]
+  },
+  "XP-3150": {
+    "read_key": [
+      80,
+      9
+    ],
+    "write_key": "Bidadari",
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ],
+    "printer_head_id_h": [
+      171,
+      189,
+      190,
+      175
+    ],
+    "printer_head_id_f": [
+      191,
+      188
+    ],
+    "stats": {
+      "MAC Address": [
+        1920,
+        1921,
+        1922,
+        1923,
+        1924,
+        1925
+      ],
+      "First TI received time": [
+        9,
+        8
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter": [
+        763,
+        762,
+        761,
+        760
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ],
+      "Paper count color": [
+        788,
+        787,
+        786,
+        785
+      ],
+      "Paper count monochrome": [
+        792,
+        791,
+        790,
+        789
+      ],
+      "Ink replacement counter - Black": [
+        554
+      ],
+      "Ink replacement counter - Cyan": [
+        555
+      ],
+      "Ink replacement counter - Magenta": [
+        556
+      ],
+      "Ink replacement counter - Yellow": [
+        557
+      ],
+      "Maintenance_box_replacement_counter": [
+        558
+      ]
+    },
+    "last_printer_fatal_errors": [
+      288,
+      289,
+      290,
+      291,
+      292,
+      293,
+      294,
+      295,
+      296,
+      297,
+      1831,
+      1832,
+      1833,
+      1834,
+      1835,
+      2036,
+      2037,
+      2038,
+      2039,
+      2040,
+      2041,
+      2042,
+      2043,
+      2044,
+      2045
+    ]
+  },
+  "ET-2550": {
+    "read_key": [
+      68,
+      1
+    ],
+    "write_key": "Gazania*",
+    "main_waste": {
+      "oids": [
+        24,
+        25,
+        30
+      ],
+      "divider": 62.06
+    },
+    "serial_number": [
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201
+    ],
+    "stats": {
+      "Maintenance required level of waste ink counter": [
+        46
+      ]
+    },
+    "raw_waste_reset": {
+      "24": 0,
+      "25": 0,
+      "30": 0,
+      "28": 0,
+      "29": 0,
+      "46": 94
+    }
+  },
+  "ET-2700": {
+    "read_key": [
+      73,
+      8
+    ],
+    "write_key": "Arantifo",
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ],
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 109.13
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 16.31
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ],
+      "First TI received time": [
+        9,
+        8
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter - rear feed": [
+        755,
+        754,
+        753,
+        752
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ],
+      "Ink replacement counter - Black": [
+        554
+      ],
+      "Ink replacement counter - Cyan": [
+        555
+      ],
+      "Ink replacement counter - Magenta": [
+        556
+      ],
+      "Ink replacement counter - Yellow": [
+        557
+      ]
+    },
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0
+    }
+  },
+  "XP-200": {
+    "read_key": [
+      25,
+      7
+    ],
+    "write_key": "Wakatobi",
+    "printer_head_id_h": [
+      122,
+      123,
+      124,
+      125,
+      126
+    ],
+    "printer_head_id_f": [
+      136,
+      137,
+      138,
+      129
+    ],
+    "main_waste": {
+      "oids": [
+        24,
+        25,
+        30
+      ],
+      "divider": 73.5
+    },
+    "borderless_waste": {
+      "oids": [
+        26,
+        27,
+        34
+      ],
+      "divider": 34.34
+    },
+    "serial_number": [
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201
+    ],
+    "stats": {
+      "Manual cleaning counter": [
+        147
+      ],
+      "Timer cleaning counter": [
+        149
+      ],
+      "Ink replacement cleaning counter": [
+        148
+      ],
+      "Total print pass counter": [
+        171,
+        170,
+        169,
+        168
+      ],
+      "Total print page counter": [
+        167,
+        166,
+        165,
+        164
+      ],
+      "Total scan counter": [
+        471,
+        470,
+        469,
+        468
+      ],
+      "First TI received time": [
+        173,
+        172
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        46
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        47
+      ],
+      "Power off timer": [
+        359,
+        358
+      ]
+    },
+    "raw_waste_reset": {
+      "24": 0,
+      "25": 0,
+      "30": 0,
+      "28": 0,
+      "29": 0,
+      "46": 94,
+      "26": 0,
+      "27": 0,
+      "34": 0,
+      "47": 94,
+      "49": 0
+    },
+    "ink_replacement_counters": {
+      "Black": {
+        "1B": 242,
+        "1S": 208,
+        "1L": 209
+      },
+      "Yellow": {
+        "1B": 248,
+        "1S": 246,
+        "1L": 247
+      },
+      "Magenta": {
+        "1B": 251,
+        "1S": 249,
+        "1L": 250
+      },
+      "Cyan": {
+        "1B": 245,
+        "1S": 243,
+        "1L": 244
+      }
+    },
+    "last_printer_fatal_errors": [
+      60,
+      203,
+      204,
+      205,
+      206,
+      467
+    ],
+    "wifi_mac_address": [
+      130,
+      131,
+      132,
+      133,
+      134,
+      135
+    ],
+    "brand_name": [
+      868,
+      869,
+      870,
+      871,
+      872,
+      873,
+      874,
+      875,
+      876,
+      877,
+      878,
+      879,
+      880,
+      881,
+      882,
+      883,
+      884,
+      885,
+      886,
+      887,
+      888,
+      889,
+      890,
+      891,
+      892,
+      893,
+      894,
+      895,
+      896,
+      897,
+      898,
+      899,
+      900,
+      901,
+      902,
+      903,
+      904,
+      905,
+      906,
+      907,
+      908,
+      909,
+      910,
+      911,
+      912,
+      913,
+      914,
+      915,
+      916,
+      917,
+      918,
+      919,
+      920,
+      921,
+      922,
+      923,
+      924,
+      925,
+      926,
+      927,
+      928,
+      929,
+      930,
+      931
+    ],
+    "model_name": [
+      934,
+      935,
+      936,
+      937,
+      938,
+      939,
+      940,
+      941,
+      942,
+      943,
+      944,
+      945,
+      946,
+      947,
+      948,
+      949,
+      950,
+      951,
+      952,
+      953,
+      954,
+      955,
+      956,
+      957,
+      958,
+      959,
+      960,
+      961,
+      962,
+      963,
+      964,
+      965,
+      966,
+      967,
+      968,
+      969,
+      970,
+      971,
+      972,
+      973,
+      974,
+      975,
+      976,
+      977,
+      978,
+      979,
+      980,
+      981,
+      982,
+      983,
+      984,
+      985,
+      986,
+      987,
+      988,
+      989,
+      990,
+      991,
+      992,
+      993,
+      994,
+      995,
+      996,
+      997
+    ]
+  },
+  "XP-207": {
+    "read_key": [
+      25,
+      7
+    ],
+    "write_key": "Wakatobi",
+    "printer_head_id_h": [
+      122,
+      123,
+      124,
+      125,
+      126
+    ],
+    "printer_head_id_f": [
+      136,
+      137,
+      138,
+      129
+    ],
+    "main_waste": {
+      "oids": [
+        24,
+        25,
+        30
+      ],
+      "divider": 73.5
+    },
+    "borderless_waste": {
+      "oids": [
+        26,
+        27,
+        34
+      ],
+      "divider": 34.34
+    },
+    "serial_number": [
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201
+    ],
+    "stats": {
+      "Manual cleaning counter": [
+        147
+      ],
+      "Timer cleaning counter": [
+        149
+      ],
+      "Ink replacement cleaning counter": [
+        148
+      ],
+      "Total print pass counter": [
+        171,
+        170,
+        169,
+        168
+      ],
+      "Total print page counter": [
+        167,
+        166,
+        165,
+        164
+      ],
+      "Total scan counter": [
+        471,
+        470,
+        469,
+        468
+      ],
+      "First TI received time": [
+        173,
+        172
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        46
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        47
+      ],
+      "Power off timer": [
+        359,
+        358
+      ]
+    },
+    "raw_waste_reset": {
+      "24": 0,
+      "25": 0,
+      "30": 0,
+      "28": 0,
+      "29": 0,
+      "46": 94,
+      "26": 0,
+      "27": 0,
+      "34": 0,
+      "47": 94,
+      "49": 0
+    },
+    "ink_replacement_counters": {
+      "Black": {
+        "1B": 242,
+        "1S": 208,
+        "1L": 209
+      },
+      "Yellow": {
+        "1B": 248,
+        "1S": 246,
+        "1L": 247
+      },
+      "Magenta": {
+        "1B": 251,
+        "1S": 249,
+        "1L": 250
+      },
+      "Cyan": {
+        "1B": 245,
+        "1S": 243,
+        "1L": 244
+      }
+    },
+    "last_printer_fatal_errors": [
+      60,
+      203,
+      204,
+      205,
+      206,
+      467
+    ],
+    "wifi_mac_address": [
+      130,
+      131,
+      132,
+      133,
+      134,
+      135
+    ],
+    "brand_name": [
+      868,
+      869,
+      870,
+      871,
+      872,
+      873,
+      874,
+      875,
+      876,
+      877,
+      878,
+      879,
+      880,
+      881,
+      882,
+      883,
+      884,
+      885,
+      886,
+      887,
+      888,
+      889,
+      890,
+      891,
+      892,
+      893,
+      894,
+      895,
+      896,
+      897,
+      898,
+      899,
+      900,
+      901,
+      902,
+      903,
+      904,
+      905,
+      906,
+      907,
+      908,
+      909,
+      910,
+      911,
+      912,
+      913,
+      914,
+      915,
+      916,
+      917,
+      918,
+      919,
+      920,
+      921,
+      922,
+      923,
+      924,
+      925,
+      926,
+      927,
+      928,
+      929,
+      930,
+      931
+    ],
+    "model_name": [
+      934,
+      935,
+      936,
+      937,
+      938,
+      939,
+      940,
+      941,
+      942,
+      943,
+      944,
+      945,
+      946,
+      947,
+      948,
+      949,
+      950,
+      951,
+      952,
+      953,
+      954,
+      955,
+      956,
+      957,
+      958,
+      959,
+      960,
+      961,
+      962,
+      963,
+      964,
+      965,
+      966,
+      967,
+      968,
+      969,
+      970,
+      971,
+      972,
+      973,
+      974,
+      975,
+      976,
+      977,
+      978,
+      979,
+      980,
+      981,
+      982,
+      983,
+      984,
+      985,
+      986,
+      987,
+      988,
+      989,
+      990,
+      991,
+      992,
+      993,
+      994,
+      995,
+      996,
+      997
+    ]
+  },
+  "TX720WD": {
+    "read_key": [
+      54,
+      6
+    ],
+    "write_key": "IhroroQU",
+    "main_waste": {
+      "divider": 79.23,
+      "oids": [
+        14,
+        15
+      ]
+    },
+    "borderless_waste": {
+      "divider": 122.84,
+      "oids": [
+        16,
+        17
+      ]
+    },
+    "raw_waste_reset": {
+      "8": 0,
+      "9": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "16": 0,
+      "17": 0,
+      "18": 0,
+      "19": 0
+    },
+    "stats": {
+      "Manual cleaning counter": [
+        126
+      ],
+      "Timer cleaning counter": [
+        97
+      ],
+      "Total print pass counter": [
+        47,
+        46,
+        45,
+        44
+      ],
+      "Total print page counter": [
+        159,
+        158
+      ],
+      "Total print page counter - duplex": [
+        161,
+        160
+      ],
+      "Total print CD-R counter": [
+        75,
+        74
+      ],
+      "Total CD-R tray open/close counter": [
+        163,
+        162
+      ],
+      "Total scan counter": [
+        477,
+        476,
+        475,
+        474
+      ]
+    },
+    "ink_replacement_counters": {
+      "Black": {
+        "1S": 102,
+        "2S": 103,
+        "3S": 98
+      },
+      "Yellow": {
+        "1S": 112,
+        "2S": 113,
+        "4S": 171
+      },
+      "Magenta": {
+        "1S": 104,
+        "2S": 105,
+        "4S": 99
+      },
+      "Cyan": {
+        "1S": 108,
+        "2S": 109,
+        "4S": 101
+      },
+      "Light Magenta": {
+        "1S": 106,
+        "2S": 107,
+        "3S": 100
+      },
+      "Light Cyan": {
+        "1S": 110,
+        "2S": 111,
+        "3S": 155
+      }
+    },
+    "serial_number": [
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240
+    ]
+  },
+  "Artisan 720": {
+    "read_key": [
+      54,
+      6
+    ],
+    "write_key": "IhroroQU",
+    "main_waste": {
+      "divider": 79.23,
+      "oids": [
+        14,
+        15
+      ]
+    },
+    "borderless_waste": {
+      "divider": 122.84,
+      "oids": [
+        16,
+        17
+      ]
+    },
+    "raw_waste_reset": {
+      "8": 0,
+      "9": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "16": 0,
+      "17": 0,
+      "18": 0,
+      "19": 0
+    },
+    "stats": {
+      "Manual cleaning counter": [
+        126
+      ],
+      "Timer cleaning counter": [
+        97
+      ],
+      "Total print pass counter": [
+        47,
+        46,
+        45,
+        44
+      ],
+      "Total print page counter": [
+        159,
+        158
+      ],
+      "Total print page counter - duplex": [
+        161,
+        160
+      ],
+      "Total print CD-R counter": [
+        75,
+        74
+      ],
+      "Total CD-R tray open/close counter": [
+        163,
+        162
+      ],
+      "Total scan counter": [
+        477,
+        476,
+        475,
+        474
+      ]
+    },
+    "ink_replacement_counters": {
+      "Black": {
+        "1S": 102,
+        "2S": 103,
+        "3S": 98
+      },
+      "Yellow": {
+        "1S": 112,
+        "2S": 113,
+        "4S": 171
+      },
+      "Magenta": {
+        "1S": 104,
+        "2S": 105,
+        "4S": 99
+      },
+      "Cyan": {
+        "1S": 108,
+        "2S": 109,
+        "4S": 101
+      },
+      "Light Magenta": {
+        "1S": 106,
+        "2S": 107,
+        "3S": 100
+      },
+      "Light Cyan": {
+        "1S": 110,
+        "2S": 111,
+        "3S": 155
+      }
+    },
+    "serial_number": [
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240
+    ]
+  },
+  "PX720WD": {
+    "read_key": [
+      54,
+      6
+    ],
+    "write_key": "IhroroQU",
+    "main_waste": {
+      "divider": 79.23,
+      "oids": [
+        14,
+        15
+      ]
+    },
+    "borderless_waste": {
+      "divider": 122.84,
+      "oids": [
+        16,
+        17
+      ]
+    },
+    "raw_waste_reset": {
+      "8": 0,
+      "9": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "16": 0,
+      "17": 0,
+      "18": 0,
+      "19": 0
+    },
+    "stats": {
+      "Manual cleaning counter": [
+        126
+      ],
+      "Timer cleaning counter": [
+        97
+      ],
+      "Total print pass counter": [
+        47,
+        46,
+        45,
+        44
+      ],
+      "Total print page counter": [
+        159,
+        158
+      ],
+      "Total print page counter - duplex": [
+        161,
+        160
+      ],
+      "Total print CD-R counter": [
+        75,
+        74
+      ],
+      "Total CD-R tray open/close counter": [
+        163,
+        162
+      ],
+      "Total scan counter": [
+        477,
+        476,
+        475,
+        474
+      ]
+    },
+    "ink_replacement_counters": {
+      "Black": {
+        "1S": 102,
+        "2S": 103,
+        "3S": 98
+      },
+      "Yellow": {
+        "1S": 112,
+        "2S": 113,
+        "4S": 171
+      },
+      "Magenta": {
+        "1S": 104,
+        "2S": 105,
+        "4S": 99
+      },
+      "Cyan": {
+        "1S": 108,
+        "2S": 109,
+        "4S": 101
+      },
+      "Light Magenta": {
+        "1S": 106,
+        "2S": 107,
+        "3S": 100
+      },
+      "Light Cyan": {
+        "1S": 110,
+        "2S": 111,
+        "3S": 155
+      }
+    },
+    "serial_number": [
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240
+    ]
+  },
+  "TX730WD": {
+    "read_key": [
+      119,
+      8
+    ],
+    "write_key": "Cattleya",
+    "main_waste": {
+      "oids": [
+        14,
+        15,
+        60
+      ],
+      "divider": 81.82
+    },
+    "borderless_waste": {
+      "oids": [
+        16,
+        17,
+        60
+      ],
+      "divider": 122.88
+    },
+    "raw_waste_reset": {
+      "8": 0,
+      "9": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "16": 0,
+      "17": 0,
+      "18": 0,
+      "19": 0,
+      "60": 0,
+      "61": 94,
+      "62": 94
+    },
+    "stats": {
+      "Manual cleaning counter": [
+        126
+      ],
+      "Timer cleaning counter": [
+        97
+      ],
+      "Total print pass counter": [
+        44,
+        45,
+        46,
+        47
+      ],
+      "Total print page counter": [
+        158,
+        159
+      ],
+      "Total print page counter (duplex)": [
+        160,
+        161
+      ],
+      "Total print CD-R counter": [
+        74,
+        75
+      ],
+      "Total print CD-R tray open/close counter": [
+        162,
+        163
+      ],
+      "Total scan counter": [
+        474,
+        475,
+        476,
+        477
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        61
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        62
+      ]
+    },
+    "last_printer_fatal_errors": [
+      59,
+      192,
+      193,
+      194,
+      195,
+      92
+    ],
+    "ink_replacement_counters": {
+      "Black": {
+        "1S": 102,
+        "2S": 103,
+        "3S": 98
+      },
+      "Yellow": {
+        "1S": 112,
+        "2S": 113,
+        "4S": 171
+      },
+      "Magenta": {
+        "1S": 104,
+        "2S": 105,
+        "4S": 99
+      },
+      "Cyan": {
+        "1S": 108,
+        "2S": 109,
+        "4S": 101
+      },
+      "Light magenta": {
+        "1S": 106,
+        "2S": 107,
+        "3S": 100
+      },
+      "Light cyan": {
+        "1S": 110,
+        "2S": 111,
+        "3S": 155
+      }
+    },
+    "serial_number": [
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240
+    ]
+  },
+  "PX730WD": {
+    "read_key": [
+      119,
+      8
+    ],
+    "write_key": "Cattleya",
+    "main_waste": {
+      "oids": [
+        14,
+        15,
+        60
+      ],
+      "divider": 81.82
+    },
+    "borderless_waste": {
+      "oids": [
+        16,
+        17,
+        60
+      ],
+      "divider": 122.88
+    },
+    "raw_waste_reset": {
+      "8": 0,
+      "9": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "16": 0,
+      "17": 0,
+      "18": 0,
+      "19": 0,
+      "60": 0,
+      "61": 94,
+      "62": 94
+    },
+    "stats": {
+      "Manual cleaning counter": [
+        126
+      ],
+      "Timer cleaning counter": [
+        97
+      ],
+      "Total print pass counter": [
+        44,
+        45,
+        46,
+        47
+      ],
+      "Total print page counter": [
+        158,
+        159
+      ],
+      "Total print page counter (duplex)": [
+        160,
+        161
+      ],
+      "Total print CD-R counter": [
+        74,
+        75
+      ],
+      "Total print CD-R tray open/close counter": [
+        162,
+        163
+      ],
+      "Total scan counter": [
+        474,
+        475,
+        476,
+        477
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        61
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        62
+      ]
+    },
+    "last_printer_fatal_errors": [
+      59,
+      192,
+      193,
+      194,
+      195,
+      92
+    ],
+    "ink_replacement_counters": {
+      "Black": {
+        "1S": 102,
+        "2S": 103,
+        "3S": 98
+      },
+      "Yellow": {
+        "1S": 112,
+        "2S": 113,
+        "4S": 171
+      },
+      "Magenta": {
+        "1S": 104,
+        "2S": 105,
+        "4S": 99
+      },
+      "Cyan": {
+        "1S": 108,
+        "2S": 109,
+        "4S": 101
+      },
+      "Light magenta": {
+        "1S": 106,
+        "2S": 107,
+        "3S": 100
+      },
+      "Light cyan": {
+        "1S": 110,
+        "2S": 111,
+        "3S": 155
+      }
+    },
+    "serial_number": [
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240
+    ]
+  },
+  "Stylus Photo PX730": {
+    "read_key": [
+      119,
+      8
+    ],
+    "write_key": "Cattleya",
+    "main_waste": {
+      "oids": [
+        14,
+        15,
+        60
+      ],
+      "divider": 81.82
+    },
+    "borderless_waste": {
+      "oids": [
+        16,
+        17,
+        60
+      ],
+      "divider": 122.88
+    },
+    "raw_waste_reset": {
+      "8": 0,
+      "9": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "16": 0,
+      "17": 0,
+      "18": 0,
+      "19": 0,
+      "60": 0,
+      "61": 94,
+      "62": 94
+    },
+    "stats": {
+      "Manual cleaning counter": [
+        126
+      ],
+      "Timer cleaning counter": [
+        97
+      ],
+      "Total print pass counter": [
+        44,
+        45,
+        46,
+        47
+      ],
+      "Total print page counter": [
+        158,
+        159
+      ],
+      "Total print page counter (duplex)": [
+        160,
+        161
+      ],
+      "Total print CD-R counter": [
+        74,
+        75
+      ],
+      "Total print CD-R tray open/close counter": [
+        162,
+        163
+      ],
+      "Total scan counter": [
+        474,
+        475,
+        476,
+        477
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        61
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        62
+      ]
+    },
+    "last_printer_fatal_errors": [
+      59,
+      192,
+      193,
+      194,
+      195,
+      92
+    ],
+    "ink_replacement_counters": {
+      "Black": {
+        "1S": 102,
+        "2S": 103,
+        "3S": 98
+      },
+      "Yellow": {
+        "1S": 112,
+        "2S": 113,
+        "4S": 171
+      },
+      "Magenta": {
+        "1S": 104,
+        "2S": 105,
+        "4S": 99
+      },
+      "Cyan": {
+        "1S": 108,
+        "2S": 109,
+        "4S": 101
+      },
+      "Light magenta": {
+        "1S": 106,
+        "2S": 107,
+        "3S": 100
+      },
+      "Light cyan": {
+        "1S": 110,
+        "2S": 111,
+        "3S": 155
+      }
+    },
+    "serial_number": [
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240
+    ]
+  },
+  "Artisan 730": {
+    "read_key": [
+      119,
+      8
+    ],
+    "write_key": "Cattleya",
+    "main_waste": {
+      "oids": [
+        14,
+        15,
+        60
+      ],
+      "divider": 81.82
+    },
+    "borderless_waste": {
+      "oids": [
+        16,
+        17,
+        60
+      ],
+      "divider": 122.88
+    },
+    "raw_waste_reset": {
+      "8": 0,
+      "9": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "16": 0,
+      "17": 0,
+      "18": 0,
+      "19": 0,
+      "60": 0,
+      "61": 94,
+      "62": 94
+    },
+    "stats": {
+      "Manual cleaning counter": [
+        126
+      ],
+      "Timer cleaning counter": [
+        97
+      ],
+      "Total print pass counter": [
+        44,
+        45,
+        46,
+        47
+      ],
+      "Total print page counter": [
+        158,
+        159
+      ],
+      "Total print page counter (duplex)": [
+        160,
+        161
+      ],
+      "Total print CD-R counter": [
+        74,
+        75
+      ],
+      "Total print CD-R tray open/close counter": [
+        162,
+        163
+      ],
+      "Total scan counter": [
+        474,
+        475,
+        476,
+        477
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        61
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        62
+      ]
+    },
+    "last_printer_fatal_errors": [
+      59,
+      192,
+      193,
+      194,
+      195,
+      92
+    ],
+    "ink_replacement_counters": {
+      "Black": {
+        "1S": 102,
+        "2S": 103,
+        "3S": 98
+      },
+      "Yellow": {
+        "1S": 112,
+        "2S": 113,
+        "4S": 171
+      },
+      "Magenta": {
+        "1S": 104,
+        "2S": 105,
+        "4S": 99
+      },
+      "Cyan": {
+        "1S": 108,
+        "2S": 109,
+        "4S": 101
+      },
+      "Light magenta": {
+        "1S": 106,
+        "2S": 107,
+        "3S": 100
+      },
+      "Light cyan": {
+        "1S": 110,
+        "2S": 111,
+        "3S": 155
+      }
+    },
+    "serial_number": [
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240
+    ]
+  },
+  "WF-7515": {
+    "read_key": [
+      101,
+      0
+    ],
+    "write_key": "Sasanqua",
+    "main_waste": {
+      "oids": [
+        20,
+        21,
+        59
+      ],
+      "divider": 196.5
+    },
+    "borderless_waste": {
+      "oids": [
+        22,
+        23,
+        59
+      ],
+      "divider": 52.05
+    },
+    "serial_number": [
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201
+    ],
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        60
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        61
+      ],
+      "Manual cleaning counter": [
+        131
+      ],
+      "Timer cleaning counter": [
+        134
+      ],
+      "Ink replacement cleaning counter": [
+        133
+      ],
+      "Total print pass counter": [
+        159,
+        158,
+        157,
+        156
+      ],
+      "Total print page counter": [
+        147,
+        146,
+        145,
+        144
+      ],
+      "Total scan counter": [
+        471,
+        470,
+        469,
+        468
+      ],
+      "Total scan counter % (ADF)": [
+        475,
+        474,
+        473,
+        472
+      ]
+    },
+    "ink_replacement_counters": {
+      "Black": {
+        "1L": 242,
+        "1S": 243,
+        "2S": 244
+      },
+      "Yellow": {
+        "1S": 248,
+        "2S": 249,
+        "3S": 250
+      },
+      "Magenta": {
+        "1S": 251,
+        "2S": 252,
+        "3S": 253
+      },
+      "Cyan": {
+        "1S": 245,
+        "2S": 246,
+        "3S": 247
+      }
+    },
+    "raw_waste_reset": {
+      "20": 0,
+      "21": 0,
+      "22": 0,
+      "23": 0,
+      "24": 0,
+      "25": 0,
+      "59": 0,
+      "60": 94,
+      "61": 94
+    }
+  },
+  "ET-2401": {
+    "read_key": [
+      74,
+      54
+    ],
+    "write_key": "Maribaya",
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 63.46
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 34.16
+    },
+    "third_waste": {
+      "oids": [
+        252,
+        253,
+        254
+      ],
+      "divider": 13.0
+    },
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0,
+      "252": 0,
+      "253": 0,
+      "254": 0,
+      "255": 94
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ],
+      "Maintenance required level of 3rd waste ink counter": [
+        255
+      ],
+      "Manual cleaning counter": [
+        90
+      ],
+      "Timer cleaning counter": [
+        89
+      ],
+      "Power cleaning counter": [
+        91
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter": [
+        776,
+        775,
+        774,
+        773
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ]
+    },
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ]
+  },
+  "ET-2403": {
+    "read_key": [
+      74,
+      54
+    ],
+    "write_key": "Maribaya",
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 63.46
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 34.16
+    },
+    "third_waste": {
+      "oids": [
+        252,
+        253,
+        254
+      ],
+      "divider": 13.0
+    },
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0,
+      "252": 0,
+      "253": 0,
+      "254": 0,
+      "255": 94
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ],
+      "Maintenance required level of 3rd waste ink counter": [
+        255
+      ],
+      "Manual cleaning counter": [
+        90
+      ],
+      "Timer cleaning counter": [
+        89
+      ],
+      "Power cleaning counter": [
+        91
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter": [
+        776,
+        775,
+        774,
+        773
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ]
+    },
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ]
+  },
+  "ET-2405": {
+    "read_key": [
+      74,
+      54
+    ],
+    "write_key": "Maribaya",
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 63.46
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 34.16
+    },
+    "third_waste": {
+      "oids": [
+        252,
+        253,
+        254
+      ],
+      "divider": 13.0
+    },
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0,
+      "252": 0,
+      "253": 0,
+      "254": 0,
+      "255": 94
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ],
+      "Maintenance required level of 3rd waste ink counter": [
+        255
+      ],
+      "Manual cleaning counter": [
+        90
+      ],
+      "Timer cleaning counter": [
+        89
+      ],
+      "Power cleaning counter": [
+        91
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter": [
+        776,
+        775,
+        774,
+        773
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ]
+    },
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ]
+  },
+  "ET-2650": {
+    "read_key": [
+      16,
+      8
+    ],
+    "write_key": "Sinabung",
+    "main_waste": {
+      "oids": [
+        24,
+        25,
+        30
+      ],
+      "divider": 62.06
+    },
+    "raw_waste_reset": {
+      "24": 0,
+      "25": 0,
+      "30": 0,
+      "28": 0,
+      "29": 0,
+      "46": 94
+    },
+    "stats": {
+      "Manual cleaning counter": [
+        147
+      ],
+      "Timer cleaning counter": [
+        149
+      ],
+      "Power cleaning counter": [
+        148
+      ],
+      "Total print pass counter": [
+        171,
+        170,
+        169,
+        168
+      ],
+      "Total print page counter": [
+        167,
+        166,
+        165,
+        164
+      ],
+      "Total scan counter": [
+        471,
+        470,
+        469,
+        468
+      ],
+      "First TI received time": [
+        173,
+        172
+      ]
+    },
+    "serial_number": [
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201
+    ]
+  },
+  "L395": {
+    "read_key": [
+      16,
+      8
+    ],
+    "write_key": "Sinabung",
+    "main_waste": {
+      "oids": [
+        24,
+        25,
+        30
+      ],
+      "divider": 62.06
+    },
+    "raw_waste_reset": {
+      "24": 0,
+      "25": 0,
+      "30": 0,
+      "28": 0,
+      "29": 0,
+      "46": 94
+    },
+    "stats": {
+      "Manual cleaning counter": [
+        147
+      ],
+      "Timer cleaning counter": [
+        149
+      ],
+      "Power cleaning counter": [
+        148
+      ],
+      "Total print pass counter": [
+        171,
+        170,
+        169,
+        168
+      ],
+      "Total print page counter": [
+        167,
+        166,
+        165,
+        164
+      ],
+      "Total scan counter": [
+        471,
+        470,
+        469,
+        468
+      ],
+      "First TI received time": [
+        173,
+        172
+      ]
+    },
+    "serial_number": [
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201
+    ]
+  },
+  "ET-2714": {
+    "read_key": [
+      151,
+      7
+    ],
+    "write_key": "Maribaya",
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ],
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 63.45
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 34.15
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ],
+      "First TI received time": [
+        9,
+        8
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter - rear feed": [
+        755,
+        754,
+        753,
+        752
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ],
+      "Ink replacement counter - Black": [
+        554
+      ],
+      "Ink replacement counter - Cyan": [
+        555
+      ],
+      "Ink replacement counter - Magenta": [
+        556
+      ],
+      "Ink replacement counter - Yellow": [
+        557
+      ]
+    },
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0
+    }
+  },
+  "ET-2721": {
+    "read_key": [
+      151,
+      7
+    ],
+    "write_key": "Maribaya",
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ],
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 63.45
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 34.15
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ],
+      "First TI received time": [
+        9,
+        8
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter - rear feed": [
+        755,
+        754,
+        753,
+        752
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ],
+      "Ink replacement counter - Black": [
+        554
+      ],
+      "Ink replacement counter - Cyan": [
+        555
+      ],
+      "Ink replacement counter - Magenta": [
+        556
+      ],
+      "Ink replacement counter - Yellow": [
+        557
+      ]
+    },
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0
+    }
+  },
+  "ET-2723": {
+    "read_key": [
+      151,
+      7
+    ],
+    "write_key": "Maribaya",
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ],
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 63.45
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 34.15
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ],
+      "First TI received time": [
+        9,
+        8
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter - rear feed": [
+        755,
+        754,
+        753,
+        752
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ],
+      "Ink replacement counter - Black": [
+        554
+      ],
+      "Ink replacement counter - Cyan": [
+        555
+      ],
+      "Ink replacement counter - Magenta": [
+        556
+      ],
+      "Ink replacement counter - Yellow": [
+        557
+      ]
+    },
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0
+    }
+  },
+  "ET-2725": {
+    "read_key": [
+      151,
+      7
+    ],
+    "write_key": "Maribaya",
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ],
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 63.45
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 34.15
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ],
+      "First TI received time": [
+        9,
+        8
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter - rear feed": [
+        755,
+        754,
+        753,
+        752
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ],
+      "Ink replacement counter - Black": [
+        554
+      ],
+      "Ink replacement counter - Cyan": [
+        555
+      ],
+      "Ink replacement counter - Magenta": [
+        556
+      ],
+      "Ink replacement counter - Yellow": [
+        557
+      ]
+    },
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0
+    }
+  },
+  "ET-2751": {
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ],
+    "read_key": [
+      73,
+      8
+    ],
+    "write_key": "Arantifo",
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 109.13
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 16.31
+    },
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0
+    },
+    "stats": {
+      "First TI received time": [
+        9,
+        8
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter - rear feed": [
+        755,
+        754,
+        753,
+        752
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ],
+      "Ink replacement counter - Black": [
+        554
+      ],
+      "Ink replacement counter - Cyan": [
+        555
+      ],
+      "Ink replacement counter - Magenta": [
+        556
+      ],
+      "Ink replacement counter - Yellow": [
+        557
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ]
+    }
+  },
+  "ET-2756": {
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ],
+    "read_key": [
+      73,
+      8
+    ],
+    "write_key": "Arantifo",
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 109.13
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 16.31
+    },
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0
+    },
+    "stats": {
+      "First TI received time": [
+        9,
+        8
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter - rear feed": [
+        755,
+        754,
+        753,
+        752
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ],
+      "Ink replacement counter - Black": [
+        554
+      ],
+      "Ink replacement counter - Cyan": [
+        555
+      ],
+      "Ink replacement counter - Magenta": [
+        556
+      ],
+      "Ink replacement counter - Yellow": [
+        557
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ]
+    }
+  },
+  "ET-2801": {
+    "read_key": [
+      74,
+      54
+    ],
+    "write_key": "Maribaya",
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 63.46
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 34.16
+    },
+    "third_waste": {
+      "oids": [
+        252,
+        253,
+        254
+      ],
+      "divider": 13.0
+    },
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0,
+      "252": 0,
+      "253": 0,
+      "254": 0,
+      "255": 94
+    },
+    "stats": {
+      "Manual cleaning counter": [
+        90
+      ],
+      "Timer cleaning counter": [
+        89
+      ],
+      "Power cleaning counter": [
+        91
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter": [
+        776,
+        775,
+        774,
+        773
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ],
+      "Maintenance required level of 3rd waste ink counter": [
+        255
+      ]
+    },
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ]
+  },
+  "ET-2803": {
+    "read_key": [
+      74,
+      54
+    ],
+    "write_key": "Maribaya",
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 63.46
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 34.16
+    },
+    "third_waste": {
+      "oids": [
+        252,
+        253,
+        254
+      ],
+      "divider": 13.0
+    },
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0,
+      "252": 0,
+      "253": 0,
+      "254": 0,
+      "255": 94
+    },
+    "stats": {
+      "Manual cleaning counter": [
+        90
+      ],
+      "Timer cleaning counter": [
+        89
+      ],
+      "Power cleaning counter": [
+        91
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter": [
+        776,
+        775,
+        774,
+        773
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ],
+      "Maintenance required level of 3rd waste ink counter": [
+        255
+      ]
+    },
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ]
+  },
+  "ET-2805": {
+    "read_key": [
+      74,
+      54
+    ],
+    "write_key": "Maribaya",
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 63.46
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 34.16
+    },
+    "third_waste": {
+      "oids": [
+        252,
+        253,
+        254
+      ],
+      "divider": 13.0
+    },
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0,
+      "252": 0,
+      "253": 0,
+      "254": 0,
+      "255": 94
+    },
+    "stats": {
+      "Manual cleaning counter": [
+        90
+      ],
+      "Timer cleaning counter": [
+        89
+      ],
+      "Power cleaning counter": [
+        91
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter": [
+        776,
+        775,
+        774,
+        773
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ],
+      "Maintenance required level of 3rd waste ink counter": [
+        255
+      ]
+    },
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ]
+  },
+  "ET-2814": {
+    "read_key": [
+      74,
+      54
+    ],
+    "write_key": "Maribaya",
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 63.46
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 34.16
+    },
+    "third_waste": {
+      "oids": [
+        252,
+        253,
+        254
+      ],
+      "divider": 13.0
+    },
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0,
+      "252": 0,
+      "253": 0,
+      "254": 0,
+      "255": 94
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ],
+      "Maintenance required level of 3rd waste ink counter": [
+        255
+      ],
+      "Manual cleaning counter": [
+        90
+      ],
+      "Timer cleaning counter": [
+        89
+      ],
+      "Power cleaning counter": [
+        91
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter": [
+        776,
+        775,
+        774,
+        773
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ]
+    },
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ]
+  },
+  "ET-2816": {
+    "read_key": [
+      74,
+      54
+    ],
+    "write_key": "Maribaya",
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 63.46
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 34.16
+    },
+    "third_waste": {
+      "oids": [
+        252,
+        253,
+        254
+      ],
+      "divider": 13.0
+    },
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0,
+      "252": 0,
+      "253": 0,
+      "254": 0,
+      "255": 94
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ],
+      "Maintenance required level of 3rd waste ink counter": [
+        255
+      ],
+      "Manual cleaning counter": [
+        90
+      ],
+      "Timer cleaning counter": [
+        89
+      ],
+      "Power cleaning counter": [
+        91
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter": [
+        776,
+        775,
+        774,
+        773
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ]
+    },
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ]
+  },
+  "ET-2818": {
+    "read_key": [
+      74,
+      54
+    ],
+    "write_key": "Maribaya",
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 63.46
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 34.16
+    },
+    "third_waste": {
+      "oids": [
+        252,
+        253,
+        254
+      ],
+      "divider": 13.0
+    },
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0,
+      "252": 0,
+      "253": 0,
+      "254": 0,
+      "255": 94
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ],
+      "Maintenance required level of 3rd waste ink counter": [
+        255
+      ],
+      "Manual cleaning counter": [
+        90
+      ],
+      "Timer cleaning counter": [
+        89
+      ],
+      "Power cleaning counter": [
+        91
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter": [
+        776,
+        775,
+        774,
+        773
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ]
+    },
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ]
+  },
+  "ET-2810": {
+    "read_key": [
+      74,
+      54
+    ],
+    "write_key": "Maribaya",
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 63.46
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 34.16
+    },
+    "third_waste": {
+      "oids": [
+        252,
+        253,
+        254
+      ],
+      "divider": 13.0
+    },
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0,
+      "252": 0,
+      "253": 0,
+      "254": 0,
+      "255": 94
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ],
+      "Maintenance required level of 3rd waste ink counter": [
+        255
+      ],
+      "Manual cleaning counter": [
+        90
+      ],
+      "Timer cleaning counter": [
+        89
+      ],
+      "Power cleaning counter": [
+        91
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter": [
+        776,
+        775,
+        774,
+        773
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ]
+    },
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ]
+  },
+  "ET-2811": {
+    "read_key": [
+      74,
+      54
+    ],
+    "write_key": "Maribaya",
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 63.46
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 34.16
+    },
+    "third_waste": {
+      "oids": [
+        252,
+        253,
+        254
+      ],
+      "divider": 13.0
+    },
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0,
+      "252": 0,
+      "253": 0,
+      "254": 0,
+      "255": 94
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ],
+      "Maintenance required level of 3rd waste ink counter": [
+        255
+      ],
+      "Manual cleaning counter": [
+        90
+      ],
+      "Timer cleaning counter": [
+        89
+      ],
+      "Power cleaning counter": [
+        91
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter": [
+        776,
+        775,
+        774,
+        773
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ]
+    },
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ]
+  },
+  "ET-2813": {
+    "read_key": [
+      74,
+      54
+    ],
+    "write_key": "Maribaya",
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 63.46
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 34.16
+    },
+    "third_waste": {
+      "oids": [
+        252,
+        253,
+        254
+      ],
+      "divider": 13.0
+    },
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0,
+      "252": 0,
+      "253": 0,
+      "254": 0,
+      "255": 94
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ],
+      "Maintenance required level of 3rd waste ink counter": [
+        255
+      ],
+      "Manual cleaning counter": [
+        90
+      ],
+      "Timer cleaning counter": [
+        89
+      ],
+      "Power cleaning counter": [
+        91
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter": [
+        776,
+        775,
+        774,
+        773
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ]
+    },
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ]
+  },
+  "ET-2815": {
+    "read_key": [
+      74,
+      54
+    ],
+    "write_key": "Maribaya",
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 63.46
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 34.16
+    },
+    "third_waste": {
+      "oids": [
+        252,
+        253,
+        254
+      ],
+      "divider": 13.0
+    },
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0,
+      "252": 0,
+      "253": 0,
+      "254": 0,
+      "255": 94
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ],
+      "Maintenance required level of 3rd waste ink counter": [
+        255
+      ],
+      "Manual cleaning counter": [
+        90
+      ],
+      "Timer cleaning counter": [
+        89
+      ],
+      "Power cleaning counter": [
+        91
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter": [
+        776,
+        775,
+        774,
+        773
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ]
+    },
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ]
+  },
+  "L3151": {
+    "read_key": [
+      151,
+      7
+    ],
+    "write_key": "Maribaya",
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 63.46
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 34.16
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ],
+      "First TI received time": [
+        9,
+        8
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter": [
+        776,
+        775,
+        774,
+        773
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ],
+      "Ink replacement counter - Black": [
+        554
+      ],
+      "Ink replacement counter - Cyan": [
+        555
+      ],
+      "Ink replacement counter - Magenta": [
+        556
+      ],
+      "Ink replacement counter - Yellow": [
+        557
+      ]
+    },
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ],
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0
+    }
+  },
+  "L3160": {
+    "read_key": [
+      151,
+      7
+    ],
+    "write_key": "Maribaya",
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 63.46
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 34.16
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ],
+      "First TI received time": [
+        9,
+        8
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter": [
+        776,
+        775,
+        774,
+        773
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ],
+      "Ink replacement counter - Black": [
+        554
+      ],
+      "Ink replacement counter - Cyan": [
+        555
+      ],
+      "Ink replacement counter - Magenta": [
+        556
+      ],
+      "Ink replacement counter - Yellow": [
+        557
+      ]
+    },
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ],
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0
+    }
+  },
+  "L3166": {
+    "read_key": [
+      151,
+      7
+    ],
+    "write_key": "Maribaya",
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 63.46
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 34.16
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ],
+      "First TI received time": [
+        9,
+        8
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter": [
+        776,
+        775,
+        774,
+        773
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ],
+      "Ink replacement counter - Black": [
+        554
+      ],
+      "Ink replacement counter - Cyan": [
+        555
+      ],
+      "Ink replacement counter - Magenta": [
+        556
+      ],
+      "Ink replacement counter - Yellow": [
+        557
+      ]
+    },
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ],
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0
+    }
+  },
+  "L3168": {
+    "read_key": [
+      151,
+      7
+    ],
+    "write_key": "Maribaya",
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 63.46
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 34.16
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ],
+      "First TI received time": [
+        9,
+        8
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter": [
+        776,
+        775,
+        774,
+        773
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ],
+      "Ink replacement counter - Black": [
+        554
+      ],
+      "Ink replacement counter - Cyan": [
+        555
+      ],
+      "Ink replacement counter - Magenta": [
+        556
+      ],
+      "Ink replacement counter - Yellow": [
+        557
+      ]
+    },
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ],
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0
+    }
+  },
+  "L4150": {
+    "read_key": [
+      73,
+      8
+    ],
+    "write_key": "Arantifo",
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 109.13
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 16.31
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ],
+      "First TI received time": [
+        9,
+        8
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter": [
+        776,
+        775,
+        774,
+        773
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ],
+      "Ink replacement counter - Black": [
+        554
+      ],
+      "Ink replacement counter - Cyan": [
+        555
+      ],
+      "Ink replacement counter - Magenta": [
+        556
+      ],
+      "Ink replacement counter - Yellow": [
+        557
+      ]
+    },
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ],
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0
+    }
+  },
+  "L4152": {
+    "read_key": [
+      73,
+      8
+    ],
+    "write_key": "Arantifo",
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 109.13
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 16.31
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ],
+      "First TI received time": [
+        9,
+        8
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter": [
+        776,
+        775,
+        774,
+        773
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ],
+      "Ink replacement counter - Black": [
+        554
+      ],
+      "Ink replacement counter - Cyan": [
+        555
+      ],
+      "Ink replacement counter - Magenta": [
+        556
+      ],
+      "Ink replacement counter - Yellow": [
+        557
+      ]
+    },
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ],
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0
+    }
+  },
+  "L4154": {
+    "read_key": [
+      73,
+      8
+    ],
+    "write_key": "Arantifo",
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 109.13
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 16.31
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ],
+      "First TI received time": [
+        9,
+        8
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter": [
+        776,
+        775,
+        774,
+        773
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ],
+      "Ink replacement counter - Black": [
+        554
+      ],
+      "Ink replacement counter - Cyan": [
+        555
+      ],
+      "Ink replacement counter - Magenta": [
+        556
+      ],
+      "Ink replacement counter - Yellow": [
+        557
+      ]
+    },
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ],
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0
+    }
+  },
+  "L4156": {
+    "read_key": [
+      73,
+      8
+    ],
+    "write_key": "Arantifo",
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 109.13
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 16.31
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ],
+      "First TI received time": [
+        9,
+        8
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter": [
+        776,
+        775,
+        774,
+        773
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ],
+      "Ink replacement counter - Black": [
+        554
+      ],
+      "Ink replacement counter - Cyan": [
+        555
+      ],
+      "Ink replacement counter - Magenta": [
+        556
+      ],
+      "Ink replacement counter - Yellow": [
+        557
+      ]
+    },
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ],
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0
+    }
+  },
+  "L4158": {
+    "read_key": [
+      73,
+      8
+    ],
+    "write_key": "Arantifo",
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 109.13
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 16.31
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ],
+      "First TI received time": [
+        9,
+        8
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter": [
+        776,
+        775,
+        774,
+        773
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ],
+      "Ink replacement counter - Black": [
+        554
+      ],
+      "Ink replacement counter - Cyan": [
+        555
+      ],
+      "Ink replacement counter - Magenta": [
+        556
+      ],
+      "Ink replacement counter - Yellow": [
+        557
+      ]
+    },
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ],
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0
+    }
+  },
+  "L4162": {
+    "read_key": [
+      73,
+      8
+    ],
+    "write_key": "Arantifo",
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 109.13
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 16.31
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ],
+      "First TI received time": [
+        9,
+        8
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter": [
+        776,
+        775,
+        774,
+        773
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ],
+      "Ink replacement counter - Black": [
+        554
+      ],
+      "Ink replacement counter - Cyan": [
+        555
+      ],
+      "Ink replacement counter - Magenta": [
+        556
+      ],
+      "Ink replacement counter - Yellow": [
+        557
+      ]
+    },
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ],
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0
+    }
+  },
+  "L4164": {
+    "read_key": [
+      73,
+      8
+    ],
+    "write_key": "Arantifo",
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 109.13
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 16.31
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ],
+      "First TI received time": [
+        9,
+        8
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter": [
+        776,
+        775,
+        774,
+        773
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ],
+      "Ink replacement counter - Black": [
+        554
+      ],
+      "Ink replacement counter - Cyan": [
+        555
+      ],
+      "Ink replacement counter - Magenta": [
+        556
+      ],
+      "Ink replacement counter - Yellow": [
+        557
+      ]
+    },
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ],
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0
+    }
+  },
+  "L4166": {
+    "read_key": [
+      73,
+      8
+    ],
+    "write_key": "Arantifo",
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 109.13
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 16.31
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ],
+      "First TI received time": [
+        9,
+        8
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter": [
+        776,
+        775,
+        774,
+        773
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ],
+      "Ink replacement counter - Black": [
+        554
+      ],
+      "Ink replacement counter - Cyan": [
+        555
+      ],
+      "Ink replacement counter - Magenta": [
+        556
+      ],
+      "Ink replacement counter - Yellow": [
+        557
+      ]
+    },
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ],
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0
+    }
+  },
+  "L4168": {
+    "read_key": [
+      73,
+      8
+    ],
+    "write_key": "Arantifo",
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 109.13
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 16.31
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ],
+      "First TI received time": [
+        9,
+        8
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter": [
+        776,
+        775,
+        774,
+        773
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ],
+      "Ink replacement counter - Black": [
+        554
+      ],
+      "Ink replacement counter - Cyan": [
+        555
+      ],
+      "Ink replacement counter - Magenta": [
+        556
+      ],
+      "Ink replacement counter - Yellow": [
+        557
+      ]
+    },
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ],
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0
+    }
+  },
+  "XP-312": {
+    "read_key": [
+      129,
+      8
+    ],
+    "write_key": "Wakatobi",
+    "printer_head_id_h": [
+      122,
+      123,
+      124,
+      125
+    ],
+    "printer_head_id_f": [
+      129
+    ],
+    "main_waste": {
+      "oids": [
+        24,
+        25
+      ],
+      "divider": 69
+    },
+    "borderless_waste": {
+      "oids": [
+        26,
+        27
+      ],
+      "divider": 32.53
+    },
+    "serial_number": [
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201
+    ],
+    "stats": {
+      "Manual cleaning counter": [
+        147
+      ],
+      "Timer cleaning counter": [
+        149
+      ],
+      "Ink replacement cleaning counter": [
+        148
+      ],
+      "Total print pass counter": [
+        171,
+        170,
+        169,
+        168
+      ],
+      "Total print page counter": [
+        167,
+        166,
+        165,
+        164
+      ],
+      "Total scan counter": [
+        471,
+        470,
+        469,
+        468
+      ],
+      "First TI received time": [
+        173,
+        172
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        46
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        47
+      ],
+      "Power off timer": [
+        359,
+        358
+      ]
+    },
+    "raw_waste_reset": {
+      "24": 0,
+      "25": 0,
+      "30": 0,
+      "28": 0,
+      "29": 0,
+      "46": 94,
+      "26": 0,
+      "27": 0,
+      "34": 0,
+      "47": 94,
+      "49": 0
+    },
+    "ink_replacement_counters": {
+      "Black": {
+        "1B": 242,
+        "1S": 208,
+        "1L": 209
+      },
+      "Yellow": {
+        "1B": 248,
+        "1S": 246,
+        "1L": 247
+      },
+      "Magenta": {
+        "1B": 251,
+        "1S": 249,
+        "1L": 250
+      },
+      "Cyan": {
+        "1B": 245,
+        "1S": 243,
+        "1L": 244
+      }
+    },
+    "last_printer_fatal_errors": [
+      60,
+      203,
+      204,
+      205,
+      206,
+      467
+    ]
+  },
+  "XP-313": {
+    "read_key": [
+      129,
+      8
+    ],
+    "write_key": "Wakatobi",
+    "printer_head_id_h": [
+      122,
+      123,
+      124,
+      125
+    ],
+    "printer_head_id_f": [
+      129
+    ],
+    "main_waste": {
+      "oids": [
+        24,
+        25
+      ],
+      "divider": 69
+    },
+    "borderless_waste": {
+      "oids": [
+        26,
+        27
+      ],
+      "divider": 32.53
+    },
+    "serial_number": [
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201
+    ],
+    "stats": {
+      "Manual cleaning counter": [
+        147
+      ],
+      "Timer cleaning counter": [
+        149
+      ],
+      "Ink replacement cleaning counter": [
+        148
+      ],
+      "Total print pass counter": [
+        171,
+        170,
+        169,
+        168
+      ],
+      "Total print page counter": [
+        167,
+        166,
+        165,
+        164
+      ],
+      "Total scan counter": [
+        471,
+        470,
+        469,
+        468
+      ],
+      "First TI received time": [
+        173,
+        172
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        46
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        47
+      ],
+      "Power off timer": [
+        359,
+        358
+      ]
+    },
+    "raw_waste_reset": {
+      "24": 0,
+      "25": 0,
+      "30": 0,
+      "28": 0,
+      "29": 0,
+      "46": 94,
+      "26": 0,
+      "27": 0,
+      "34": 0,
+      "47": 94,
+      "49": 0
+    },
+    "ink_replacement_counters": {
+      "Black": {
+        "1B": 242,
+        "1S": 208,
+        "1L": 209
+      },
+      "Yellow": {
+        "1B": 248,
+        "1S": 246,
+        "1L": 247
+      },
+      "Magenta": {
+        "1B": 251,
+        "1S": 249,
+        "1L": 250
+      },
+      "Cyan": {
+        "1B": 245,
+        "1S": 243,
+        "1L": 244
+      }
+    },
+    "last_printer_fatal_errors": [
+      60,
+      203,
+      204,
+      205,
+      206,
+      467
+    ]
+  },
+  "XP-343": {
+    "read_key": [
+      1,
+      5
+    ],
+    "write_key": "Suramadu",
+    "main_waste": {
+      "oids": [
+        24,
+        25,
+        30
+      ],
+      "divider": 39.9
+    },
+    "borderless_waste": {
+      "oids": [
+        26,
+        27,
+        34
+      ],
+      "divider": 32.55
+    },
+    "raw_waste_reset": {
+      "24": 0,
+      "25": 0,
+      "30": 0,
+      "28": 0,
+      "29": 0,
+      "46": 94,
+      "26": 0,
+      "27": 0,
+      "34": 0,
+      "47": 94,
+      "49": 0
+    },
+    "stats": {
+      "Manual cleaning counter": [
+        147
+      ],
+      "Timer cleaning counter": [
+        149
+      ],
+      "Power cleaning counter": [
+        148
+      ],
+      "Total print pass counter": [
+        171,
+        170,
+        169,
+        168
+      ],
+      "Total print page counter": [
+        167,
+        166,
+        165,
+        164
+      ],
+      "Total scan counter": [
+        471,
+        470,
+        469,
+        468
+      ],
+      "First TI received time": [
+        173,
+        172
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        46
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        47
+      ]
+    },
+    "serial_number": [
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201
+    ]
+  },
+  "XP-345": {
+    "read_key": [
+      1,
+      5
+    ],
+    "write_key": "Suramadu",
+    "main_waste": {
+      "oids": [
+        24,
+        25,
+        30
+      ],
+      "divider": 39.9
+    },
+    "borderless_waste": {
+      "oids": [
+        26,
+        27,
+        34
+      ],
+      "divider": 32.55
+    },
+    "raw_waste_reset": {
+      "24": 0,
+      "25": 0,
+      "30": 0,
+      "28": 0,
+      "29": 0,
+      "46": 94,
+      "26": 0,
+      "27": 0,
+      "34": 0,
+      "47": 94,
+      "49": 0
+    },
+    "stats": {
+      "Manual cleaning counter": [
+        147
+      ],
+      "Timer cleaning counter": [
+        149
+      ],
+      "Power cleaning counter": [
+        148
+      ],
+      "Total print pass counter": [
+        171,
+        170,
+        169,
+        168
+      ],
+      "Total print page counter": [
+        167,
+        166,
+        165,
+        164
+      ],
+      "Total scan counter": [
+        471,
+        470,
+        469,
+        468
+      ],
+      "First TI received time": [
+        173,
+        172
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        46
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        47
+      ]
+    },
+    "serial_number": [
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201
+    ]
+  },
+  "XP-423": {
+    "read_key": [
+      85,
+      5
+    ],
+    "write_key": "Muscari.",
+    "main_waste": {
+      "oids": [
+        24,
+        25,
+        30
+      ],
+      "divider": 196.5
+    },
+    "borderless_waste": {
+      "oids": [
+        26,
+        27,
+        34
+      ],
+      "divider": 52.05
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        46
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        47
+      ]
+    },
+    "raw_waste_reset": {
+      "24": 0,
+      "25": 0,
+      "26": 0,
+      "27": 0,
+      "28": 0,
+      "29": 0,
+      "30": 0,
+      "34": 0,
+      "46": 94,
+      "47": 94,
+      "49": 0
+    },
+    "serial_number": [
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201
+    ]
+  },
+  "XP-425": {
+    "read_key": [
+      85,
+      5
+    ],
+    "write_key": "Muscari.",
+    "main_waste": {
+      "oids": [
+        24,
+        25,
+        30
+      ],
+      "divider": 196.5
+    },
+    "borderless_waste": {
+      "oids": [
+        26,
+        27,
+        34
+      ],
+      "divider": 52.05
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        46
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        47
+      ]
+    },
+    "raw_waste_reset": {
+      "24": 0,
+      "25": 0,
+      "26": 0,
+      "27": 0,
+      "28": 0,
+      "29": 0,
+      "30": 0,
+      "34": 0,
+      "46": 94,
+      "47": 94,
+      "49": 0
+    },
+    "serial_number": [
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201
+    ]
+  },
+  "XP-225": {
+    "read_key": [
+      85,
+      5
+    ],
+    "write_key": "Muscari.",
+    "main_waste": {
+      "oids": [
+        24,
+        25,
+        30
+      ],
+      "divider": 196.5
+    },
+    "borderless_waste": {
+      "oids": [
+        26,
+        27,
+        34
+      ],
+      "divider": 52.05
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        46
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        47
+      ]
+    },
+    "raw_waste_reset": {
+      "24": 0,
+      "25": 0,
+      "26": 0,
+      "27": 0,
+      "28": 0,
+      "29": 0,
+      "30": 0,
+      "34": 0,
+      "46": 94,
+      "47": 94,
+      "49": 0
+    },
+    "serial_number": [
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201
+    ]
+  },
+  "XP-235": {
+    "read_key": [
+      133,
+      5
+    ],
+    "write_key": "Polyxena",
+    "main_waste": {
+      "oids": [
+        24,
+        25,
+        30
+      ],
+      "divider": 39.9
+    },
+    "borderless_waste": {
+      "oids": [
+        26,
+        27,
+        34
+      ],
+      "divider": 32.55
+    },
+    "raw_waste_reset": {
+      "24": 0,
+      "25": 0,
+      "30": 0,
+      "28": 0,
+      "29": 0,
+      "46": 94,
+      "26": 0,
+      "27": 0,
+      "34": 0,
+      "47": 94,
+      "49": 0
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        46
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        47
+      ]
+    }
+  },
+  "XP-433": {
+    "read_key": [
+      133,
+      5
+    ],
+    "write_key": "Polyxena",
+    "main_waste": {
+      "oids": [
+        24,
+        25,
+        30
+      ],
+      "divider": 39.9
+    },
+    "borderless_waste": {
+      "oids": [
+        26,
+        27,
+        34
+      ],
+      "divider": 32.55
+    },
+    "raw_waste_reset": {
+      "24": 0,
+      "25": 0,
+      "30": 0,
+      "28": 0,
+      "29": 0,
+      "46": 94,
+      "26": 0,
+      "27": 0,
+      "34": 0,
+      "47": 94,
+      "49": 0
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        46
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        47
+      ]
+    }
+  },
+  "XP-435": {
+    "read_key": [
+      133,
+      5
+    ],
+    "write_key": "Polyxena",
+    "main_waste": {
+      "oids": [
+        24,
+        25,
+        30
+      ],
+      "divider": 39.9
+    },
+    "borderless_waste": {
+      "oids": [
+        26,
+        27,
+        34
+      ],
+      "divider": 32.55
+    },
+    "raw_waste_reset": {
+      "24": 0,
+      "25": 0,
+      "30": 0,
+      "28": 0,
+      "29": 0,
+      "46": 94,
+      "26": 0,
+      "27": 0,
+      "34": 0,
+      "47": 94,
+      "49": 0
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        46
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        47
+      ]
+    }
+  },
+  "XP-611": {
+    "read_key": [
+      121,
+      4
+    ],
+    "write_key": "Gossypiu",
+    "main_waste": {
+      "oids": [
+        16,
+        17,
+        6
+      ],
+      "divider": 84.5
+    },
+    "borderless_waste": {
+      "oids": [
+        18,
+        19,
+        6
+      ],
+      "divider": 29.03
+    },
+    "raw_waste_reset": {
+      "16": 0,
+      "17": 0,
+      "6": 0,
+      "52": 94,
+      "20": 0,
+      "21": 0,
+      "18": 0,
+      "19": 0,
+      "53": 94,
+      "493": 0
+    },
+    "stats": {
+      "Timer cleaning counter": [
+        245
+      ],
+      "Total print pass counter": [
+        99,
+        98,
+        97,
+        96
+      ],
+      "Total print CD-R counter": [
+        255,
+        254
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        52
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        53
+      ]
+    },
+    "serial_number": [
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225
+    ]
+  },
+  "XP-615": {
+    "read_key": [
+      121,
+      4
+    ],
+    "write_key": "Gossypiu",
+    "main_waste": {
+      "oids": [
+        16,
+        17,
+        6
+      ],
+      "divider": 84.5
+    },
+    "borderless_waste": {
+      "oids": [
+        18,
+        19,
+        6
+      ],
+      "divider": 29.03
+    },
+    "raw_waste_reset": {
+      "16": 0,
+      "17": 0,
+      "6": 0,
+      "52": 94,
+      "20": 0,
+      "21": 0,
+      "18": 0,
+      "19": 0,
+      "53": 94,
+      "493": 0
+    },
+    "stats": {
+      "Timer cleaning counter": [
+        245
+      ],
+      "Total print pass counter": [
+        99,
+        98,
+        97,
+        96
+      ],
+      "Total print CD-R counter": [
+        255,
+        254
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        52
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        53
+      ]
+    },
+    "serial_number": [
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225
+    ]
+  },
+  "XP-621": {
+    "read_key": [
+      87,
+      5
+    ],
+    "write_key": "Althaea.",
+    "main_waste": {
+      "oids": [
+        16,
+        17,
+        6
+      ],
+      "divider": 84.5
+    },
+    "borderless_waste": {
+      "oids": [
+        18,
+        19,
+        6
+      ],
+      "divider": 33.7
+    },
+    "raw_waste_reset": {
+      "16": 0,
+      "17": 0,
+      "6": 0,
+      "52": 94,
+      "20": 0,
+      "21": 0,
+      "18": 0,
+      "19": 0,
+      "53": 94,
+      "493": 0
+    },
+    "stats": {
+      "Timer cleaning counter": [
+        245
+      ],
+      "Total print pass counter": [
+        99,
+        98,
+        97,
+        96
+      ],
+      "Total print CD-R counter": [
+        255,
+        254
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        52
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        53
+      ]
+    },
+    "serial_number": [
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225
+    ]
+  },
+  "XP-625": {
+    "read_key": [
+      87,
+      5
+    ],
+    "write_key": "Althaea.",
+    "main_waste": {
+      "oids": [
+        16,
+        17,
+        6
+      ],
+      "divider": 84.5
+    },
+    "borderless_waste": {
+      "oids": [
+        18,
+        19,
+        6
+      ],
+      "divider": 33.7
+    },
+    "raw_waste_reset": {
+      "16": 0,
+      "17": 0,
+      "6": 0,
+      "52": 94,
+      "20": 0,
+      "21": 0,
+      "18": 0,
+      "19": 0,
+      "53": 94,
+      "493": 0
+    },
+    "stats": {
+      "Timer cleaning counter": [
+        245
+      ],
+      "Total print pass counter": [
+        99,
+        98,
+        97,
+        96
+      ],
+      "Total print CD-R counter": [
+        255,
+        254
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        52
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        53
+      ]
+    },
+    "serial_number": [
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225
+    ]
+  },
+  "XP-701": {
+    "read_key": [
+      40,
+      0
+    ],
+    "write_key": "Hibiscus",
+    "main_waste": {
+      "oids": [
+        16,
+        17,
+        6
+      ],
+      "divider": 84.5
+    },
+    "borderless_waste": {
+      "oids": [
+        18,
+        19,
+        6
+      ],
+      "divider": 29.03
+    },
+    "raw_waste_reset": {
+      "16": 0,
+      "17": 0,
+      "6": 0,
+      "52": 94,
+      "20": 0,
+      "21": 0,
+      "18": 0,
+      "19": 0,
+      "53": 94,
+      "493": 0
+    },
+    "stats": {
+      "Timer cleaning counter": [
+        245
+      ],
+      "Total print pass counter": [
+        99,
+        98,
+        97,
+        96
+      ],
+      "Total print CD-R counter": [
+        255,
+        254
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        52
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        53
+      ]
+    },
+    "serial_number": [
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225
+    ]
+  },
+  "XP-702": {
+    "read_key": [
+      40,
+      0
+    ],
+    "write_key": "Hibiscus",
+    "main_waste": {
+      "oids": [
+        16,
+        17,
+        6
+      ],
+      "divider": 84.5
+    },
+    "borderless_waste": {
+      "oids": [
+        18,
+        19,
+        6
+      ],
+      "divider": 29.03
+    },
+    "raw_waste_reset": {
+      "16": 0,
+      "17": 0,
+      "6": 0,
+      "52": 94,
+      "20": 0,
+      "21": 0,
+      "18": 0,
+      "19": 0,
+      "53": 94,
+      "493": 0
+    },
+    "stats": {
+      "Timer cleaning counter": [
+        245
+      ],
+      "Total print pass counter": [
+        99,
+        98,
+        97,
+        96
+      ],
+      "Total print CD-R counter": [
+        255,
+        254
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        52
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        53
+      ]
+    },
+    "serial_number": [
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225
+    ]
+  },
+  "XP-821": {
+    "read_key": [
+      87,
+      5
+    ],
+    "write_key": "Althaea.",
+    "main_waste": {
+      "oids": [
+        16,
+        17,
+        6
+      ],
+      "divider": 84.5
+    },
+    "borderless_waste": {
+      "oids": [
+        18,
+        19,
+        6
+      ],
+      "divider": 33.7
+    },
+    "raw_waste_reset": {
+      "16": 0,
+      "17": 0,
+      "6": 0,
+      "52": 94,
+      "20": 0,
+      "21": 0,
+      "18": 0,
+      "19": 0,
+      "53": 94,
+      "493": 0
+    },
+    "stats": {
+      "Timer cleaning counter": [
+        245
+      ],
+      "Total print pass counter": [
+        99,
+        98,
+        97,
+        96
+      ],
+      "Total print CD-R counter": [
+        255,
+        254
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        52
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        53
+      ]
+    },
+    "serial_number": [
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225
+    ]
+  },
+  "XP-2100": {
+    "read_key": [
+      80,
+      9
+    ],
+    "write_key": "Bidadari",
+    "main_waste": {
+      "oids": [
+        337,
+        338,
+        336
+      ],
+      "divider": 69.0
+    },
+    "borderless_waste": {
+      "oids": [
+        339,
+        340,
+        336
+      ],
+      "divider": 30.49
+    },
+    "raw_waste_reset": {
+      "336": 0,
+      "337": 0,
+      "338": 0,
+      "339": 0,
+      "340": 0,
+      "341": 0,
+      "343": 94,
+      "342": 0,
+      "344": 94,
+      "28": 0
+    },
+    "stats": {
+      "First TI received time": [
+        9,
+        8
+      ],
+      "Manual cleaning counter": [
+        203
+      ],
+      "Timer cleaning counter": [
+        205
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ],
+      "Total print page counter": [
+        792,
+        791,
+        790,
+        789
+      ],
+      "Ink replacement counter - Black": [
+        554
+      ],
+      "Ink replacement counter - Cyan": [
+        555
+      ],
+      "Ink replacement counter - Magenta": [
+        556
+      ],
+      "Ink replacement counter - Yellow": [
+        557
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        343
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        344
+      ]
+    },
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ]
+  },
+  "XP-2151": {
+    "read_key": [
+      80,
+      9
+    ],
+    "write_key": "Bidadari",
+    "main_waste": {
+      "oids": [
+        337,
+        338,
+        336
+      ],
+      "divider": 69.0
+    },
+    "borderless_waste": {
+      "oids": [
+        339,
+        340,
+        336
+      ],
+      "divider": 30.49
+    },
+    "raw_waste_reset": {
+      "336": 0,
+      "337": 0,
+      "338": 0,
+      "339": 0,
+      "340": 0,
+      "341": 0,
+      "343": 94,
+      "342": 0,
+      "344": 94,
+      "28": 0
+    },
+    "stats": {
+      "First TI received time": [
+        9,
+        8
+      ],
+      "Manual cleaning counter": [
+        203
+      ],
+      "Timer cleaning counter": [
+        205
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ],
+      "Total print page counter": [
+        792,
+        791,
+        790,
+        789
+      ],
+      "Ink replacement counter - Black": [
+        554
+      ],
+      "Ink replacement counter - Cyan": [
+        555
+      ],
+      "Ink replacement counter - Magenta": [
+        556
+      ],
+      "Ink replacement counter - Yellow": [
+        557
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        343
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        344
+      ]
+    },
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ]
+  },
+  "XP-2155": {
+    "read_key": [
+      80,
+      9
+    ],
+    "write_key": "Bidadari",
+    "main_waste": {
+      "oids": [
+        337,
+        338,
+        336
+      ],
+      "divider": 69.0
+    },
+    "borderless_waste": {
+      "oids": [
+        339,
+        340,
+        336
+      ],
+      "divider": 30.49
+    },
+    "raw_waste_reset": {
+      "336": 0,
+      "337": 0,
+      "338": 0,
+      "339": 0,
+      "340": 0,
+      "341": 0,
+      "343": 94,
+      "342": 0,
+      "344": 94,
+      "28": 0
+    },
+    "stats": {
+      "First TI received time": [
+        9,
+        8
+      ],
+      "Manual cleaning counter": [
+        203
+      ],
+      "Timer cleaning counter": [
+        205
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ],
+      "Total print page counter": [
+        792,
+        791,
+        790,
+        789
+      ],
+      "Ink replacement counter - Black": [
+        554
+      ],
+      "Ink replacement counter - Cyan": [
+        555
+      ],
+      "Ink replacement counter - Magenta": [
+        556
+      ],
+      "Ink replacement counter - Yellow": [
+        557
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        343
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        344
+      ]
+    },
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ]
+  },
+  "XP-2205": {
+    "read_key": [
+      75,
+      54
+    ],
+    "write_key": "Kenjeran",
+    "main_waste": {
+      "oids": [
+        337,
+        338,
+        336
+      ],
+      "divider": 69.0
+    },
+    "borderless_waste": {
+      "oids": [
+        339,
+        340,
+        336
+      ],
+      "divider": 30.49
+    },
+    "raw_waste_reset": {
+      "336": 0,
+      "337": 0,
+      "338": 0,
+      "339": 0,
+      "340": 0,
+      "341": 0,
+      "343": 94,
+      "342": 0,
+      "344": 94,
+      "28": 0
+    },
+    "stats": {
+      "First TI received time": [
+        9,
+        8
+      ],
+      "Manual cleaning counter": [
+        203
+      ],
+      "Timer cleaning counter": [
+        205
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ],
+      "Total print page counter": [
+        792,
+        791,
+        790,
+        789
+      ],
+      "Ink replacement counter - Black": [
+        554
+      ],
+      "Ink replacement counter - Cyan": [
+        555
+      ],
+      "Ink replacement counter - Magenta": [
+        556
+      ],
+      "Ink replacement counter - Yellow": [
+        557
+      ],
+      "Maintenance required level of 1st waste ink counter": [
+        343
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        344
+      ],
+      "Power off timer 1": [
+        230,
+        229
+      ],
+      "Power off timer 2": [
+        231,
+        230
+      ],
+      "Power off timer 3": [
+        262,
+        261
+      ]
+    },
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ],
+    "wifi_mac_address": [
+      1920,
+      1921,
+      1922,
+      1923,
+      1924,
+      1925
+    ]
+  },
+  "XP-3151": {
+    "read_key": [
+      80,
+      9
+    ],
+    "write_key": "Bidadari",
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ],
+    "printer_head_id_h": [
+      171,
+      189,
+      190,
+      175
+    ],
+    "printer_head_id_f": [
+      191,
+      188
+    ],
+    "stats": {
+      "MAC Address": [
+        1920,
+        1921,
+        1922,
+        1923,
+        1924,
+        1925
+      ],
+      "First TI received time": [
+        9,
+        8
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter": [
+        763,
+        762,
+        761,
+        760
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ],
+      "Paper count color": [
+        788,
+        787,
+        786,
+        785
+      ],
+      "Paper count monochrome": [
+        792,
+        791,
+        790,
+        789
+      ],
+      "Ink replacement counter - Black": [
+        554
+      ],
+      "Ink replacement counter - Cyan": [
+        555
+      ],
+      "Ink replacement counter - Magenta": [
+        556
+      ],
+      "Ink replacement counter - Yellow": [
+        557
+      ],
+      "Maintenance_box_replacement_counter": [
+        558
+      ]
+    },
+    "last_printer_fatal_errors": [
+      288,
+      289,
+      290,
+      291,
+      292,
+      293,
+      294,
+      295,
+      296,
+      297,
+      1831,
+      1832,
+      1833,
+      1834,
+      1835,
+      2036,
+      2037,
+      2038,
+      2039,
+      2040,
+      2041,
+      2042,
+      2043,
+      2044,
+      2045
+    ]
+  },
+  "XP-3155": {
+    "read_key": [
+      80,
+      9
+    ],
+    "write_key": "Bidadari",
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ],
+    "printer_head_id_h": [
+      171,
+      189,
+      190,
+      175
+    ],
+    "printer_head_id_f": [
+      191,
+      188
+    ],
+    "stats": {
+      "MAC Address": [
+        1920,
+        1921,
+        1922,
+        1923,
+        1924,
+        1925
+      ],
+      "First TI received time": [
+        9,
+        8
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter": [
+        763,
+        762,
+        761,
+        760
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ],
+      "Paper count color": [
+        788,
+        787,
+        786,
+        785
+      ],
+      "Paper count monochrome": [
+        792,
+        791,
+        790,
+        789
+      ],
+      "Ink replacement counter - Black": [
+        554
+      ],
+      "Ink replacement counter - Cyan": [
+        555
+      ],
+      "Ink replacement counter - Magenta": [
+        556
+      ],
+      "Ink replacement counter - Yellow": [
+        557
+      ],
+      "Maintenance_box_replacement_counter": [
+        558
+      ]
+    },
+    "last_printer_fatal_errors": [
+      288,
+      289,
+      290,
+      291,
+      292,
+      293,
+      294,
+      295,
+      296,
+      297,
+      1831,
+      1832,
+      1833,
+      1834,
+      1835,
+      2036,
+      2037,
+      2038,
+      2039,
+      2040,
+      2041,
+      2042,
+      2043,
+      2044,
+      2045
+    ]
+  },
+  "ET-2701": {
+    "read_key": [
+      73,
+      8
+    ],
+    "write_key": "Arantifo",
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ],
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 109.13
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 16.31
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ],
+      "First TI received time": [
+        9,
+        8
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter - rear feed": [
+        755,
+        754,
+        753,
+        752
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ],
+      "Ink replacement counter - Black": [
+        554
+      ],
+      "Ink replacement counter - Cyan": [
+        555
+      ],
+      "Ink replacement counter - Magenta": [
+        556
+      ],
+      "Ink replacement counter - Yellow": [
+        557
+      ]
+    },
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0
+    }
+  },
+  "ET-2703": {
+    "read_key": [
+      73,
+      8
+    ],
+    "write_key": "Arantifo",
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ],
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 109.13
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 16.31
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ],
+      "First TI received time": [
+        9,
+        8
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter - rear feed": [
+        755,
+        754,
+        753,
+        752
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ],
+      "Ink replacement counter - Black": [
+        554
+      ],
+      "Ink replacement counter - Cyan": [
+        555
+      ],
+      "Ink replacement counter - Magenta": [
+        556
+      ],
+      "Ink replacement counter - Yellow": [
+        557
+      ]
+    },
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0
+    }
+  },
+  "ET-2705": {
+    "read_key": [
+      73,
+      8
+    ],
+    "write_key": "Arantifo",
+    "serial_number": [
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611,
+      1612,
+      1613
+    ],
+    "main_waste": {
+      "oids": [
+        48,
+        49,
+        47
+      ],
+      "divider": 109.13
+    },
+    "borderless_waste": {
+      "oids": [
+        50,
+        51,
+        47
+      ],
+      "divider": 16.31
+    },
+    "stats": {
+      "Maintenance required level of 1st waste ink counter": [
+        54
+      ],
+      "Maintenance required level of 2nd waste ink counter": [
+        55
+      ],
+      "First TI received time": [
+        9,
+        8
+      ],
+      "Total print pass counter": [
+        133,
+        132,
+        131,
+        130
+      ],
+      "Total print page counter - rear feed": [
+        755,
+        754,
+        753,
+        752
+      ],
+      "Total scan counter": [
+        1843,
+        1842,
+        1841,
+        1840
+      ],
+      "Ink replacement counter - Black": [
+        554
+      ],
+      "Ink replacement counter - Cyan": [
+        555
+      ],
+      "Ink replacement counter - Magenta": [
+        556
+      ],
+      "Ink replacement counter - Yellow": [
+        557
+      ]
+    },
+    "raw_waste_reset": {
+      "48": 0,
+      "49": 0,
+      "47": 0,
+      "52": 0,
+      "53": 0,
+      "54": 94,
+      "50": 0,
+      "51": 0,
+      "55": 94,
+      "28": 0
+    }
+  }
+}
